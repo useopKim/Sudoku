@@ -1,0 +1,141 @@
+# 02. UI 명세 (UI Spec)
+
+[← README](../README.md)
+
+## 1. 공통 규칙
+
+| 항목 | 값 |
+| :-- | :-- |
+| 기준 해상도 | 1080 × 1920 (세로 고정), Canvas Scaler = *Scale With Screen Size*, Match = 0.5 |
+| 화면 방향 | Portrait 고정 |
+| 안전 영역 | `SafeAreaFitter` 컴포넌트로 노치/제스처 바 대응 (루트 패널에 적용) |
+| 터치 영역 | 버튼 최소 **48dp** (≈ 144px @1080) |
+| 폰트 | TMP Font Asset 1개(한글 정적 서브셋 + 동적 폴백), 숫자 전용 Bold 폰트 |
+| 패널 전환 | `UIManager.Show<TPanel>()` + CanvasGroup 페이드(0.15s), 뒤로가기 키(Android Back) 처리 |
+| 해상도 대응 | 20:9 등 긴 화면에서는 **보드 크기 고정, 여백으로 흡수** (보드 폭 = 화면폭 − 좌우 32px) |
+
+## 2. 씬 / 계층
+
+```text
+Boot.unity            # 서비스 초기화(Save, Consent, Ads, GPGS), 완료 후 Main 로드
+Main.unity
+├── Canvas (ScreenSpace-Overlay)
+│   ├── SafeAreaRoot
+│   │   ├── LobbyPanel
+│   │   ├── GamePanel
+│   │   ├── StatsPanel / ThemePanel / SettingsPanel / CalendarPanel
+│   │   └── TutorialPanel
+│   ├── PopupLayer        # 난이도 선택, 일시정지, 결과, 부활, 확인 다이얼로그
+│   ├── ToastLayer        # 업적 해제/보상 토스트
+│   └── BlockerLayer      # 광고 로딩/통신 중 입력 차단 + 스피너
+├── EventSystem
+└── AudioRoot / Bootstrap
+```
+
+## 3. 화면별 구성
+
+### 3.1 LobbyPanel
+```text
+┌──────────────────────────┐
+│ [닉네임] [등급배지] [⚙]   │  상단 바
+│ Lv.12 ▓▓▓▓▓░░░ 240/400   │  EXP 슬라이더
+│                          │
+│        S U D O K U       │  로고
+│  ┌──────────────────┐    │
+│  │ 오늘의 도전 🔥7일 │    │  카드 (미완료 시 펄스, 완료 시 ✔)
+│  └──────────────────┘    │
+│  [ 이어하기 · Normal 12:40 ]  (진행 중 게임이 있을 때만)
+│  [      새 게임 시작     ] │  → 난이도 팝업
+│                          │
+│ [🏆업적] [📊순위] [🎨테마] [📈통계]│  하단 네비
+│ [        배너 광고        ] │  (선택: 로비 배너)
+└──────────────────────────┘
+```
+
+### 3.2 GamePanel
+```text
+┌──────────────────────────┐
+│ [⏸] Normal  ♥♥♥  02:41   │  상단 정보 바
+│ ┌──────────────────────┐ │
+│ │      9×9 보드         │ │  정사각형 (AspectRatioFitter 1:1)
+│ └──────────────────────┘ │
+│  [⚡ 자동 완성]            │  조건 충족 시에만 표시
+│ [↶Undo][🧽][✏ON/OFF][💡힌트 1/AD]│  도구 바
+│ [1][2][3][4][5][6][7][8][9]│  키패드 (남은 개수 뱃지)
+│ [        배너 광고        ] │  하단 적응형 배너
+└──────────────────────────┘
+```
+- **배너는 키패드 아래 최하단**에 고정, 키패드와 최소 16dp 간격 (오클릭 방지 → 정책 및 평점 보호)
+- 키패드 숫자 버튼에 **남은 개수**(9 − 정답 배치 수) 작은 뱃지 표시
+
+### 3.3 팝업
+
+| 팝업 | 구성 |
+| :-- | :-- |
+| 난이도 선택 | 4개 카드(난이도명·예상 시간·획득 EXP), 해당 난이도 최고 기록 표시 |
+| 일시정지 | 보드 가림, [계속] [다시 시작] [메인으로] [설정] |
+| 부활 | "하트를 모두 잃었어요" · [📺 광고 보고 부활] · [포기] |
+| 결과(클리어) | 별점, 시간/실수/힌트, EXP 게이지 애니메이션, [📺 EXP 2배], [새 게임] [메인] |
+| 결과(오버) | [새 게임] [메인] (부활 사용했으면 광고 버튼 숨김) |
+| 레벨업/등급 승급 | 풀스크린 연출 + 해금 보상 안내 |
+| 동의(UMP) | SDK 제공 폼 (직접 UI 불필요) |
+
+## 4. 보드 · 셀 설계
+
+### 4.1 레이아웃
+- 셀 크기 = `boardWidth / 9`를 **런타임 계산** → `GridLayoutGroup.cellSize` 설정 후 `enabled = false` (레이아웃 재계산 비용 제거)
+- 3×3 굵은 구분선: 81개 Outline이 아니라 **얇은 선 Image 4개 + 굵은 선 Image 4개**를 보드 위에 오버레이 (또는 박스 9개 배경 패널 + 간격)
+- 하이라이트는 셀 배경 `Image.color`만 변경 (재생성/재배치 금지)
+
+### 4.2 셀 프리팹 (`SudokuCell.prefab`)
+```text
+SudokuCell (Button/Raycast Image, CellView.cs)
+├── Bg        (Image)            # 상태 색
+├── Value     (TMP)              # 메인 숫자
+└── Notes     (TMP)              # 메모 1개로 처리
+```
+- **메모는 TMP 1개 + 모노스페이스 문자열**: 3줄 × 3칸, 없는 후보는 공백
+  ```csharp
+  // notesMask: bit0=1 ... bit8=9
+  static string BuildNotes(int mask)
+  {
+      var sb = new System.Text.StringBuilder(24);
+      for (int n = 1; n <= 9; n++)
+      {
+          sb.Append((mask & (1 << (n - 1))) != 0 ? (char)('0' + n) : ' ');
+          if (n % 3 != 0) sb.Append(' ');
+          else if (n < 9) sb.Append('\n');
+      }
+      return sb.ToString();
+  }
+  // TMP 설정: <mspace=0.6em> 적용, Line Spacing 조정, Auto Size 끔
+  ```
+- 셀 81개 × TMP 2개 = **162개** (초안 방식 대비 약 1/4)
+- 값/메모 변경 시에만 `SetText` 호출 (`dirty` 플래그), 문자열 할당 최소화(`SetText(string)` 캐시 테이블 `"1".."9"`)
+
+### 4.3 셀 상태 · 색상 토큰
+
+| 상태 | 배경 | 글자 |
+| :-- | :-- | :-- |
+| 기본 | `bg` | — |
+| 주어진 숫자(Given) | `bg` | `textGiven` (진함) |
+| 유저 입력 | `bg` | `textUser` (강조색) |
+| 힌트 | `bg` | `textHint` (금색) + 작은 아이콘 |
+| 오답 | `bgError` | `textError` + (색약 모드: ✕ 아이콘) |
+| 선택 셀 | `bgSelected` | — |
+| 같은 행/열/박스 | `bgRegion` | — |
+| 같은 숫자 | `bgSameNumber` | — |
+| 메모 | `bg` | `textNote` (작게, 50% 알파) |
+
+색상은 `ThemeData`(ScriptableObject) 한 곳에서 관리 → 테마 교체 = 에셋 교체. 색 토큰 이름은 위 표 그대로 사용.
+
+## 5. 입력/연출 규칙
+- 오답: 셀 흔들림(0.15s) + 햅틱 짧게 + 하트 감소 애니메이션
+- 구역 완성: 해당 셀 순차 스케일 펄스(셀당 0.02s 지연)
+- 클리어: 모든 셀 웨이브 → 결과 팝업 (총 1.2초 이내, 탭으로 스킵 가능)
+- 트윈: DOTween 또는 코루틴 + `AnimationCurve` (GC 방지 위해 캐시 사용)
+- 모든 `Update` 폴링 금지: 타이머는 `GameManager`가 1초 단위로 이벤트 발행
+
+## 6. 외부 에셋 정책
+- 초안의 "외부 이미지 에셋 없음"은 **MVP 한정**으로 유지. 출시 전에 아이콘/배지/배경은 SVG→PNG 또는 TMP Sprite Asset으로 교체.
+- 아이콘 시트는 **Sprite Atlas** 1~2개로 묶어 드로우콜 최소화.
