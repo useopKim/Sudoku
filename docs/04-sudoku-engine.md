@@ -56,8 +56,8 @@ void Search(Grid g, ref int count, int limit) {
 | :-- | :-- | :-- |
 | Easy | Naked Single, Hidden Single | 싱글만으로 완전 풀이 |
 | Normal | + Naked/Hidden Pair, Pointing/Claiming | 위 기법으로 풀이 가능 |
-| Hard | + Naked/Hidden Triple, X-Wing | 〃 |
-| Expert | + XY-Wing, Swordfish, (이상은 백트래킹 필요 시 제외 권장) | 〃 |
+| Hard | + X-Wing | 〃 |
+| Expert | + XY-Wing, Swordfish (이상은 백트래킹 필요 시 제외) | 〃 |
 
 - **MVP 단순화**: Easy/Normal = 싱글 기반 풀이 가능 여부 + given 수 범위, Hard/Expert = 싱글만으로 안 풀림 + given 수 범위. 이후 기법을 하나씩 추가.
 - 기법 풀이가 불가능한 퍼즐(추측 필요)은 **Expert에서도 폐기** (유저가 "찍기"를 강요받지 않도록)
@@ -131,3 +131,30 @@ public bool CanAutoComplete(GameSession s) {
 | 힌트 유효성 | 힌트 적용 후 `CountSolutions == 1` 유지 |
 | 자동 완성 | 판정 true일 때 싱글만으로 끝까지 해결 가능 |
 | 성능 | 난이도별 평균/최악 생성 시간 로그 (CI에서 임계치 초과 시 경고) |
+
+---
+
+## 9. 구현 결과 (실측)
+
+`Assets/_Project/Scripts/Core` 구현 후 .NET 8 환경에서 난이도별 100판을 생성해 측정한 값입니다 (모바일 IL2CPP는 수 배 느릴 수 있음 → `PuzzlePool` 선생성 필수).
+
+| 난이도 | 유일해 | 요청 등급 일치 | 평균 주어진 칸 | 평균/최대 생성 시간 |
+| :-- | :-: | :-: | :-: | :-: |
+| Easy | 100% | 100% | ≈ 41.6 | 0 / 4 ms |
+| Normal | 100% | 100% | ≈ 27 | 24 / 118 ms |
+| Hard | 100% | 99% | ≈ 26 | 63 / 221 ms |
+| Expert | 100% | 100% | ≈ 25 | 38 / 201 ms |
+
+### 구현된 기법 사다리 (8종)
+`Naked Single → Hidden Single → Naked Pair → Pointing/Claiming → Hidden Pair → X-Wing → XY-Wing → Swordfish`  
+등급 매핑: Easy ≤ Hidden Single / Normal ≤ Pointing·Claiming / Hard ≤ X-Wing / **Expert = XY-Wing 또는 Swordfish가 필요**.
+
+### 설계 반영 사항
+- **유일해 보장 방식:** 칸 제거를 "기법 상한(cap) 내에서 논리 풀이가 끝까지 되는 경우"에만 허용 → 논리 풀이가 완료되면 해는 반드시 유일하다. 생성 경로에는 `CountSolutions`가 필요 없고, 테스트에서 `CountSolutions == 1`로 독립 검증한다. (기법 구현이 틀려 후보를 잘못 지우면 이 검증이 실패하므로 **기법의 건전성 검증을 겸한다**)
+- **주어진 칸 수는 참고값:** 난이도 판정은 필요 기법이 우선이다. 목표 칸 수에 도달한 뒤에도 *목표 등급이 될 때까지* 추가 제거하므로 §1.1 표의 칸 수보다 적게 나온다(예: Normal ≈ 27칸). 칸 수를 UI에 노출하지 말 것.
+- **기법 확장:** `Technique` enum 뒤에 항목을 추가하고 `TechniqueSolver.Next()`의 적용 순서에 한 줄 넣으면 된다. Expert 상한(`DifficultyInfo.Cap`)과 등급 매핑(`FromTechnique`)만 함께 조정한다. 생성 로직이 바뀌면 `SudokuGenerator.GeneratorVersion`을 올려야 한다 (오늘의 도전 결과가 달라지므로).
+- **오늘의 도전:** `DailyChallenge.Generate`는 시도 횟수 100. 요일별 난이도(월·화 Easy, 수·목 Normal, 금·토 Hard, 일 Expert), 기준 시간대 KST(UTC+9).
+- **Undo 스택은 저장하지 않음:** 이어하기 후에는 Undo가 비어 있고, 안내 중이던 힌트(PendingHint)도 복원되지 않는다.
+
+### 힌트 데이터 (2단계 힌트용)
+`HintFinder.Find`는 `Hint { Index, Value, Technique(확정까지 쓴 최고 기법), Placement(마지막 단계 기법), Unit(Hidden Single이 성립한 행/열/박스 0~26) }`를 돌려준다. 선택 칸이 있으면 그 칸이 논리로 확정되는 단계까지 풀이를 진행해 해당 단계의 기법을 안내하고, 논리로 확정되지 않으면 정답만 공개(`Placement = None`)한다.

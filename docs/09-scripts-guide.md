@@ -1,0 +1,148 @@
+# 09. 구현 스크립트 적용 가이드
+
+[← README](../README.md)
+
+`Assets/_Project/` 아래에 [03-architecture.md](03-architecture.md) 구조대로 구현한 C# 스크립트입니다. Unity 프로젝트의 `Assets/` 폴더에 그대로 복사하면 됩니다.
+
+## 1. 검증 상태
+
+| 영역 | 검증 방법 | 결과 |
+| :-- | :-- | :-- |
+| Core / Game (순수 C#) | .NET 8 콘솔에서 실제 실행, EditMode 테스트 38개를 NUnit 스텁 러너로 실행. 난이도별 퍼즐 100판 생성 검증(유일해 100%) | **38/38 통과** |
+| Services / UI | Unity API를 스텁으로 대체해 전체 컴파일 + `Loc` 키 자동 검증(코드의 정적 키 36개가 ko/en JSON에 모두 존재) | 컴파일 성공 (Unity 에디터에서는 실행 안 해봄) |
+| `AdMobService`, `ConsentService`, `GpgsService`, Firebase | 플러그인 API 문서 기준으로 작성, **플러그인 없이는 컴파일 검증 불가** | 미검증 → 아래 §3 주의 참고 |
+
+> Unity 에디터에서 처음 열 때 플러그인 버전 차이로 컴파일 오류가 날 수 있는 곳은 위 3개 파일뿐입니다 (스크립팅 심볼로 격리되어 있어 심볼을 켜기 전에는 컴파일에 포함되지 않음).
+
+## 2. 적용 순서
+
+1. `Assets/_Project/` 복사 → 패키지 확인: **TextMeshPro, Unity UI(ugui), Test Framework** (Package Manager)
+2. asmdef 5개가 인식되는지 확인: `Sudoku.Core / Game / Services / UI / Tests.EditMode`
+3. Test Runner → EditMode → 전체 실행 (생성기 테스트는 수 초 소요)
+4. §4의 씬 구성 → §5 리소스 → 에디터에서 Boot 씬 실행 (Mock 광고/GPGS로 전체 흐름 동작)
+5. 플러그인 임포트 후 §3의 심볼 활성화
+
+## 3. 스크립팅 심볼 · 플러그인 연결
+
+| 심볼 | 활성화 시 | 선행 작업 |
+| :-- | :-- | :-- |
+| `SUDOKU_ADMOB` | `AdMobService`, `ConsentService`(UMP) 사용 | Google Mobile Ads Unity Plugin 임포트, AdMob 앱 ID 설정, `AdIds.cs` 실광고 ID 교체 |
+| `SUDOKU_GPGS` | `GpgsService` 사용 | GPGS 플러그인 임포트, Android Setup 리소스 입력, `GpgsIds.cs`의 `REPLACE_*` 교체 |
+| `SUDOKU_FIREBASE` | `AnalyticsService`가 Firebase로 전송 (없으면 콘솔 로그) | Firebase Analytics 패키지 |
+
+- `Bootstrap`은 **에디터에서는 항상 Mock**(`MockAdService`, `MockGameServices`)을 쓰고, 기기 빌드에서만 심볼에 따라 실제 구현을 선택합니다.
+- **asmdef 주의:** 플러그인이 자체 asmdef를 제공하면 `Sudoku.Services.asmdef`의 `references`에 해당 어셈블리 이름(예: `GoogleMobileAds`)을 추가해야 합니다. 플러그인이 asmdef 없이 `Assembly-CSharp`에 들어가면 asmdef 어셈블리에서 보이지 않습니다 → 그 경우 플러그인 폴더에 asmdef를 만들거나 어셈블리 이름을 확인해 연결하세요.
+- 광고 단위 ID는 `DEVELOPMENT_BUILD` / 에디터에서는 Google 공식 테스트 ID, 릴리스 빌드에서는 `AdIds`의 `REPLACE` 값이 쓰입니다. **교체하지 않은 채 릴리스 빌드를 올리지 마세요.**
+- Android Manifest: `INTERNET`, `ACCESS_NETWORK_STATE`, `com.google.android.gms.permission.AD_ID`, `VIBRATE`, AdMob `APPLICATION_ID` meta-data.
+
+## 4. 씬 구성
+
+### 4.1 Boot.unity
+| 오브젝트 | 컴포넌트 | 연결 |
+| :-- | :-- | :-- |
+| `Bootstrap` | `Bootstrap` | `balanceAsset` = `BalanceConfigAsset`(Create → Sudoku → Balance Config), `mainScene` = `"Main"` |
+- Build Settings에 Boot(0), Main(1) 순서로 등록. Main을 직접 실행하면 `UIManager`가 자동으로 Boot를 로드합니다.
+
+### 4.2 Main.unity
+```text
+Canvas (Scale With Screen Size 1080×1920, Match 0.5)
+├── SafeAreaRoot            [SafeAreaFitter]
+│   ├── LobbyPanel          [CanvasGroup, LobbyPanel]
+│   │   ├── DailyCard       [Button, DailyCard]
+│   │   └── Theme/Calendar 버튼 (LobbyPanel.theme / calendar, 선택)
+│   └── GamePanel           [CanvasGroup, GamePanel]
+│       ├── Hud             [HudView]
+│       ├── Board           [BoardView]  └ Grid (RectTransform + GridLayoutGroup, 정사각형: AspectRatioFitter 1:1)
+│       ├── AutoCompleteBtn [Button, AutoCompleteButton]
+│       ├── HintBubble      [HintBubble]  (말풍선 root 오브젝트는 기본 비활성 가능)
+│       ├── Toolbar         [ToolbarView]  (자동 메모 버튼 포함)
+│       ├── Keypad          [KeypadView]
+│       ├── BannerSpacer    (RectTransform, 높이 0 → 배너 높이만큼 런타임 조정)
+│       └── PauseCover      (비활성 상태의 가림 이미지)
+├── PopupLayer              (각 팝업은 CanvasGroup + 해당 스크립트)
+│   ├── DifficultyPopup / PausePopup / RevivePopup / ResultPopup
+│   ├── LevelUpPopup / ConfirmPopup / SettingsPopup / StatsPopup
+│   ├── ThemePopup / CalendarPopup / TutorialPopup
+├── ToastLayer              [CanvasGroup, Toast]
+├── BlockerLayer            [CanvasGroup, Blocker]   (전체 화면 반투명 이미지 + 스피너)
+├── ThemeManager (빈 오브젝트) [ThemeManager]  themes = ThemeData 5종(light, dark, pastel, wood, hanji)
+└── UIManager (빈 오브젝트) [UIManager]  panels = {LobbyPanel, GamePanel}, popups = {위 팝업 11개}
+EventSystem
+```
+- 모든 팝업/패널은 **GameObject를 활성 상태로 둡니다** (`PanelBase`가 알파·레이캐스트로 숨김 처리 → 이벤트 구독이 유지됨).
+- 팝업은 `PopupLayer` 안에서 마지막 순서가 위에 그려집니다 (`Show()`가 `SetAsLastSibling` 호출).
+- `GamePanel.canvas` = 루트 Canvas, `bannerSpacer` = BannerSpacer.
+
+### 4.3 `SudokuCell.prefab`
+```text
+SudokuCell  [Image(raycast ON, 투명 가능), CellView]
+├── Bg      Image          → CellView.bg   (SudokuCell 자신의 Image를 써도 됨)
+├── Value   TMP_Text       → CellView.value  (중앙 정렬, Bold, Auto Size OFF)
+└── Notes   TMP_Text       → CellView.notes  (Rich Text ON, 3줄, 작은 글자, Raycast Target OFF)
+```
+- `BoardView`: `grid`(GridLayoutGroup 오브젝트), `cellPrefab`, `theme`(ThemeData 에셋: Create → Sudoku → Theme) 연결.
+- 셀 크기는 첫 `Bind` 시 `grid.rect.width / 9`로 계산 후 레이아웃 그룹을 끕니다. **Board가 화면에 정사각형으로 배치된 뒤**(AspectRatioFitter) 첫 게임을 시작해야 정확합니다.
+- 숫자 TMP는 `Value`와 `Notes` **2개뿐** → 보드 전체 TMP 162개.
+
+### 4.4 주요 SerializeField 연결표
+| 스크립트 | 필드 | 연결 대상 |
+| :-- | :-- | :-- |
+| `KeypadView` | `buttons[9]`, `remainLabels[9]` | 숫자 버튼 1~9, 각 버튼의 남은 개수 TMP |
+| `ToolbarView` | `undo, erase, note, hint, autoNotes`, `noteState`, `hintCount`, `hintAdIcon`, `hintRevealMark`, `autoNotesAdIcon` | 도구 버튼, ON/OFF 라벨, 힌트 잔여 TMP, `[AD]` 아이콘, 안내 중 `정답 보기` 표시, 자동 메모 `[AD]` 아이콘 |
+| `GamePanel` | `board, keypad, toolbar, hud, autoComplete, hintBubble, pauseCover, bannerSpacer, canvas` | 게임 화면 구성 요소 |
+| `HintBubble` | `root, message, reveal, close` | 말풍선 루트, 문구 TMP, [정답 보기], [닫기] |
+| `HudView` | `pause`, `difficulty`, `timer`, `hearts[3]`, `infinite` | 상단 바 요소 |
+| `LobbyPanel` | `nickname, levelText, tierText, expText, expBar, tierBadge, tierColors[5], daily, resume, newGame, resumeLabel, settings, achievements, leaderboard, stats, signIn` | 로비 요소 |
+| `DifficultyPopup` | `buttons[4]`, `labels[4]` (Easy→Expert 순) | 난이도 카드 4개 |
+| `ResultPopup` | `title, stats, expGain, levelText, stars[3], expArea, expBar, doubleExp, newGame, lobby` | 결과 화면 |
+| `SettingsPopup` | 토글 8개 + `twoStepHint`(선택) + `privacyOptions, removeAds, close, tutorial`(선택) | 설정 항목 |
+| `ThemePopup` | `content`(목록 부모), `itemPrefab`(ThemeItemView), `close` | 테마 목록 |
+| `ThemeItemView` | `select, adTrial, title, status, previewBg, previewAccent, lockedOverlay, equippedMark` | 테마 카드 프리팹 |
+| `CalendarPopup` | `monthTitle, progress, claimLabel, prev, next, claim, close, grid, dayPrefab` | 달력 (`grid`는 7열 GridLayoutGroup) |
+| `CalendarDayView` | `day, stamp, todayMark` | 날짜 셀 프리팹 |
+| `TutorialPopup` | `title, body, pageLabel, nextLabel, pageVisuals[](선택), next, skip` | 튜토리얼 |
+
+## 5. 리소스
+
+| 경로 | 내용 |
+| :-- | :-- |
+| `Resources/Localization/ko.json`, `en.json` | **프로젝트에 포함됨(68개 키)**. `{"entries":[{"key":..,"value":..}]}` 형식, 첫 사용 시 설정 언어(기본 ko)로 자동 로드 |
+| `Resources/Audio/sfx_tap, sfx_place, sfx_wrong, sfx_complete, sfx_unitdone, sfx_levelup, sfx_hint, sfx_button` | 효과음(`.wav`/`.ogg`). 없으면 무음 |
+
+새 문구를 추가할 때는 코드에서 `Loc.T("key", "기본 한국어")` / `Loc.Fmt("key", "기본 {0}", 값)`을 쓰고 ko/en JSON에 같은 키를 넣으세요. 키가 없으면 코드의 기본 문구가 표시됩니다. 동적 키 접두어: `diff_`, `tier_`, `theme_`, `tech_`, `tut_{n}_`.
+
+## 6. 호출 흐름 (요약)
+
+```text
+Boot: Bootstrap ─ 로컬 로드 → 피드백 → (Mock | 실제) 서비스 선택 → UMP 동의(최대 8초) → 광고 Init
+                 → GameFlow.Init → GPGS 자동 로그인 → Main 로드
+Lobby 새 게임 → DifficultyPopup → GameFlow.StartNewGame → PuzzlePool(없으면 백그라운드 생성) → GameSession
+Playing 입력 → GamePanel → GameSession.Input → 이벤트 → BoardView(변경 셀만) / 키패드·도구·자동완성(프레임당 1회)
+저장 → CellChanged 후 0.5초 디바운스 · 일시정지 · OnApplicationPause에서 snapshot.json
+완료 → GameFlow.CompleteGame(EXP·통계·스트릭·업적·리더보드·클라우드) → ResultPopup
+힌트 → RequestHint: 1단계(위치·기법 안내, 힌트 1회 소모) → 같은 버튼으로 2단계(정답 입력). 자동 메모 → RequestAutoNotes(보상형 광고, 판당 1회)
+결과 이탈(새 게임/메인) → LeaveResult → 전면 광고 정책(AdPolicy) 통과 시에만 노출
+```
+
+## 7. 미구현 · 후속 작업
+
+| 항목 | 상태 |
+| :-- | :-- |
+| 광고 제거 IAP | `NullIapService`(자리표시자). Unity IAP/Play Billing 연동 필요 |
+| Undo 스택 / 안내 중인 힌트 저장 | 의도적 제외 (이어하기 후 Undo 불가, 진행 중이던 힌트 안내는 사라짐) |
+| 리더보드 조작 방지 | 증분 상한 검증 미구현 (EXP는 `ExpCalculator`가 계산하므로 로컬 변조에는 취약) |
+| 주간 도전 / 알림 / 인앱 리뷰 | 미구현 |
+| 튜토리얼 일러스트, 테마 에셋(색 5종 ScriptableObject), 효과음 | 에셋 제작 필요 (`ThemeData`는 에디터에서 Create → Sudoku → Theme으로 생성) |
+| 실기기 검증 | AdMob/GPGS/Firebase 연동 코드, 모든 UI 레이아웃은 Unity 에디터·기기에서 직접 확인 필요 |
+
+## 8. 이번 확장 (v2) 변경 요약
+
+| 영역 | 내용 |
+| :-- | :-- |
+| 엔진 | `XYWing`, `Swordfish` 추가 → Expert 적중률 28% → **100%**, 등급 매핑 개편(Hard ≤ X-Wing, Expert = XY-Wing/Swordfish) |
+| 힌트 | `Hint`에 `Placement`/`Unit` 추가, 선택 칸 대상 힌트가 해당 칸이 확정되는 기법을 안내. `GameSession.StartHint/RevealPendingHint`, `GameFlow.RequestHint` 2단계 흐름 |
+| 자동 메모 | `AutoNotesCommand`(Undo 가능), `GameSession.FillAutoNotes`, `GameFlow.RequestAutoNotes`(보상형 광고, 판당 1회) |
+| 테마 | `ThemeRules`(레벨 해금), `ThemeManager`/`ThemePopup`/`ThemeItemView`, 광고 체험(저장 안 함), `ThemeData` 힌트 색 2종 |
+| 달력 | `DailyCalendar`(월 집계/보상 15일·300 EXP), `CalendarPopup`/`CalendarDayView`, `claimedMonths`(클라우드 병합 포함) |
+| 튜토리얼 | `TutorialPopup` 5페이지, 첫 실행 자동 표시(`UIManager`), 설정에서 다시 보기 |
+| 기타 | 현지화 파일(ko/en) 포함 및 자동 로드, `SettingsData.twoStepHint`, 테스트 12개 추가(총 38개) |

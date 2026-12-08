@@ -8,76 +8,135 @@
 3. **서비스는 인터페이스 뒤에**: `IAdService`, `IGameServices`, `ISaveService` → 에디터/오프라인용 Mock 교체
 4. **매 입력은 Command**: Undo/Redo, 저장 복원, 리플레이 모두 동일 구조
 
-## 2. 폴더 구조 (확정안)
+## 2. 폴더 구조 (구현 반영본)
 
 ```text
-Assets/
-├── _Project/
-│   ├── Scenes/
-│   │   ├── Boot.unity                 # 서비스 초기화 → Main 로드
-│   │   └── Main.unity                 # 패널 전환 단일 씬
-│   ├── Scripts/
-│   │   ├── Core/                      # Sudoku.Core.asmdef (noEngineReferences)
-│   │   │   ├── Board/
-│   │   │   │   ├── Grid.cs            # int[81] 값 + 불변 헬퍼(행/열/박스 인덱스 테이블)
-│   │   │   │   ├── Candidates.cs      # ushort[81] 후보 비트마스크
-│   │   │   │   └── Difficulty.cs      # enum + 난이도 파라미터
-│   │   │   ├── Solver/
-│   │   │   │   ├── SudokuSolver.cs    # 백트래킹(MRV) + 해 개수 카운트(최대 2)
-│   │   │   │   ├── TechniqueSolver.cs # 싱글/페어/X-Wing... 사람 방식 풀이 + 사용 기법 기록
-│   │   │   │   └── HintFinder.cs      # 가장 쉬운 다음 수 + 기법 이름
-│   │   │   ├── Generator/
-│   │   │   │   ├── SudokuGenerator.cs # 완성판 생성 → 칸 제거 → 유일해·등급 검증
-│   │   │   │   ├── DifficultyGrader.cs
-│   │   │   │   └── DeterministicRng.cs# xorshift 등 플랫폼 독립 난수 (오늘의 도전)
-│   │   │   └── Commands/
-│   │   │       ├── ICommand.cs
-│   │   │       └── PlaceNumber/ToggleNote/Erase/UseHint Command
-│   │   ├── Game/                      # Sudoku.Game.asmdef
-│   │   │   ├── GameSession.cs         # 현재 판 상태(보드/메모/하트/시간/힌트) + 이벤트
-│   │   │   ├── GameFlow.cs            # 상태 머신: Boot→Lobby→Playing→Paused→Result
-│   │   │   ├── AutoCompleteService.cs # 조건 판정 + 실행 시퀀스 데이터
-│   │   │   ├── ExpCalculator.cs       # EXP/레벨/등급 순수 계산
-│   │   │   ├── DailyChallenge.cs      # 날짜 → 시드 → 퍼즐, 완료 기록
-│   │   │   └── Data/
-│   │   │       ├── UserProgressData.cs   # 영구 데이터(JSON)
-│   │   │       ├── GameSnapshot.cs       # 진행 중 판 저장용
-│   │   │       └── SettingsData.cs
-│   │   ├── UI/                        # Sudoku.UI.asmdef
-│   │   │   ├── Core/ UIManager.cs, PanelBase.cs, PopupBase.cs, SafeAreaFitter.cs
-│   │   │   ├── Lobby/ LobbyPanel.cs, DifficultyPopup.cs, DailyCard.cs
-│   │   │   ├── Game/  GamePanel.cs, BoardView.cs, CellView.cs, KeypadView.cs,
-│   │   │   │          ToolbarView.cs, HudView.cs, AutoCompleteButton.cs
-│   │   │   ├── Result/ ResultPopup.cs, ReviveePopup.cs, LevelUpPopup.cs
-│   │   │   ├── Meta/  StatsPanel.cs, ThemePanel.cs, SettingsPanel.cs, CalendarPanel.cs
-│   │   │   └── Common/ Toast.cs, Blocker.cs, LocalizedText.cs
-│   │   └── Services/                  # Sudoku.Services.asmdef
-│   │       ├── Save/    ISaveService.cs, LocalSaveService.cs, CloudMerge.cs
-│   │       ├── Games/   IGameServices.cs, GpgsService.cs, MockGameServices.cs
-│   │       ├── Ads/     IAdService.cs, AdMobService.cs, ConsentService.cs, AdPolicy.cs
-│   │       ├── Iap/     IapService.cs (광고 제거)
-│   │       ├── Audio/   AudioService.cs, HapticService.cs
-│   │       ├── Analytics/ AnalyticsService.cs (Firebase)
-│   │       └── Bootstrap.cs           # 서비스 생성/주입, DontDestroyOnLoad
-│   ├── Prefabs/       SudokuCell, Panels, Popups, Toast
-│   ├── Themes/        ThemeData(ScriptableObject) × N
-│   ├── Localization/  ko.json / en.json (또는 Unity Localization)
-│   ├── Art/ Audio/ Fonts/
-│   └── Tests/EditMode/  SolverTests, GeneratorTests, ExpTests, MergeTests
-├── Plugins/Android/ (AndroidManifest, gradle 템플릿)
-├── GooglePlayGames/ · GoogleMobileAds/ · ExternalDependencyManager/
-└── StreamingAssets/  (선택: 사전 생성 퍼즐 풀 puzzles_*.txt)
+Assets/_Project/
+├── Resources
+│   └── Localization
+│       ├── en.json
+│       └── ko.json
+├── Scripts
+│   ├── Core
+│   │   ├── Board
+│   │   │   ├── Difficulty.cs
+│   │   │   ├── Geo.cs
+│   │   │   ├── Grid.cs
+│   │   │   └── PlayBoard.cs
+│   │   ├── Commands
+│   │   │   └── Commands.cs
+│   │   ├── Generator
+│   │   │   ├── DeterministicRng.cs
+│   │   │   └── SudokuGenerator.cs
+│   │   ├── Solver
+│   │   │   ├── HintFinder.cs
+│   │   │   ├── SudokuSolver.cs
+│   │   │   └── TechniqueSolver.cs
+│   │   └── Sudoku.Core.asmdef
+│   ├── Game
+│   │   ├── Abstractions
+│   │   │   └── Services.cs
+│   │   ├── Data
+│   │   │   ├── BalanceConfig.cs
+│   │   │   ├── BalanceConfigAsset.cs
+│   │   │   ├── GameSnapshot.cs
+│   │   │   └── UserProgressData.cs
+│   │   ├── AutoCompleteService.cs
+│   │   ├── CloudMerge.cs
+│   │   ├── DailyCalendar.cs
+│   │   ├── DailyChallenge.cs
+│   │   ├── ExpCalculator.cs
+│   │   ├── GameContext.cs
+│   │   ├── GameFlow.cs
+│   │   ├── GameSession.cs
+│   │   ├── PuzzlePool.cs
+│   │   ├── Sudoku.Game.asmdef
+│   │   └── ThemeRules.cs
+│   ├── Services
+│   │   ├── Ads
+│   │   │   ├── AdIds.cs
+│   │   │   ├── AdMobService.cs
+│   │   │   ├── AdPolicy.cs
+│   │   │   └── MockAdService.cs
+│   │   ├── Analytics
+│   │   │   └── AnalyticsService.cs
+│   │   ├── Audio
+│   │   │   └── FeedbackService.cs
+│   │   ├── Games
+│   │   │   ├── GameServices.cs
+│   │   │   └── GpgsService.cs
+│   │   ├── Iap
+│   │   │   └── IapService.cs
+│   │   ├── Save
+│   │   │   └── LocalSaveService.cs
+│   │   ├── Bootstrap.cs
+│   │   └── Sudoku.Services.asmdef
+│   └── UI
+│       ├── Common
+│       │   ├── ConfirmPopup.cs
+│       │   ├── Loc.cs
+│       │   ├── ThemeData.cs
+│       │   ├── ThemeManager.cs
+│       │   └── Toast.cs
+│       ├── Core
+│       │   ├── PanelBase.cs
+│       │   ├── SafeAreaFitter.cs
+│       │   └── UIManager.cs
+│       ├── Game
+│       │   ├── AutoCompleteButton.cs
+│       │   ├── BoardView.cs
+│       │   ├── CellView.cs
+│       │   ├── GamePanel.cs
+│       │   ├── HintBubble.cs
+│       │   ├── HintText.cs
+│       │   ├── HudView.cs
+│       │   ├── KeypadView.cs
+│       │   ├── PausePopup.cs
+│       │   └── ToolbarView.cs
+│       ├── Lobby
+│       │   ├── DailyCard.cs
+│       │   ├── DifficultyPopup.cs
+│       │   └── LobbyPanel.cs
+│       ├── Meta
+│       │   ├── CalendarDayView.cs
+│       │   ├── CalendarPopup.cs
+│       │   ├── SettingsPopup.cs
+│       │   ├── StatsPopup.cs
+│       │   ├── ThemeItemView.cs
+│       │   ├── ThemePopup.cs
+│       │   └── TutorialPopup.cs
+│       ├── Result
+│       │   ├── LevelUpPopup.cs
+│       │   ├── ResultPopup.cs
+│       │   └── RevivePopup.cs
+│       └── Sudoku.UI.asmdef
+└── Tests
+    └── EditMode
+        ├── CoreTests.cs
+        ├── FeatureTests.cs
+        ├── GameTests.cs
+        └── Sudoku.Tests.EditMode.asmdef
 ```
 
-### asmdef 참조 방향
+### 구현 시 문서 초안 대비 변경점
+| 변경 | 이유 |
+| :-- | :-- |
+| 서비스 **인터페이스**(`ISaveService`, `IGameServices`, `IAdService` …)를 `Game/Abstractions/`로 이동 | `GameFlow`(Game)가 인터페이스를 쓰고, 구현(Services)은 Game을 참조 → 인터페이스가 Services에 있으면 asmdef 순환 참조 |
+| `AppContext` → **`GameContext`** | `System.AppContext`와 이름 충돌(CS0104) |
+| `CloudMerge`를 Services → **Game** | `GameFlow`(로그인 직후 병합)와 `GpgsService`(충돌 콜백)가 모두 사용하는 순수 로직 |
+| `PlayBoard`를 Game → **Core** | 명령(Command)이 보드를 조작하므로 Core 내부에 있어야 Unity 비의존 유지 |
+| `ReviveePopup` → `RevivePopup`, 추가: `PausePopup`, `ConfirmPopup`, `SettingsPopup`, `StatsPopup`, `ThemeData`, `Loc`, `PuzzlePool`, `BalanceConfig(+Asset)` | 일시정지/확인/설정 팝업 및 현지화·밸런스 분리 |
+| Meta: `ThemePanel`/`CalendarPanel`/`TutorialPanel` → **`ThemePopup`/`CalendarPopup`/`TutorialPopup`** (패널이 아닌 팝업), 추가: `ThemeManager`, `ThemeRules`, `DailyCalendar`, `HintBubble`, `HintText` | 로비 위에 겹쳐 열리는 보조 화면이라 팝업 스택으로 처리 |
+
+### asmdef 참조 방향 (구현 반영)
 ```text
-Core  ←  Game  ←  UI
-  ↖       ↑       ↗
-      Services
+Sudoku.Core  ←  Sudoku.Game  ←  Sudoku.UI  (+ Unity.TextMeshPro, UnityEngine.UI)
+                    ↑
+              Sudoku.Services  (구현체 + Bootstrap)
+Sudoku.Tests.EditMode → Core, Game, Services
 ```
-- `Core`는 아무것도 참조하지 않음 (`Auto Referenced` 끔, `No Engine References` 체크)
-- `UI` → `Game`, `Services(인터페이스)`; `Services` → `Game`
-- `Tests.EditMode` → `Core`, `Game`
+- `UI`는 `Services`를 참조하지 않는다 (`GameContext.Current`의 인터페이스만 사용).
+- `Services`가 `Bootstrap`으로 모든 구현을 조립한다 (UI 씬은 Boot → Main 순서로만 로드).
 
 ## 3. 스크립트 책임 요약
 
@@ -91,7 +150,7 @@ Core  ←  Game  ←  UI
 | `ExpCalculator` | EXP/레벨/등급 | `int Calc(result)`, `LevelInfo FromTotal(long exp)` |
 | `GameFlow` | 화면/상태 전환 | `Start(Difficulty)`, `Resume()`, `Finish(result)` |
 | `BoardView` | 81셀 생성/갱신 | `Bind(GameSession)` 이벤트 구독, 변경 셀만 갱신 |
-| `ISaveService` | 로컬 저장 | `Load<T>()`, `Save<T>()`(원자적), `SaveSnapshot()` |
+| `ISaveService` (Game/Abstractions) | 로컬 저장 | `Load<T>()`, `Save<T>()`(원자적), `SaveSnapshot()` |
 | `IGameServices` | 로그인/업적/순위/클라우드 | `SignIn`, `Unlock`, `Increment`, `Submit`, `Load/SaveCloud` |
 | `IAdService` | 광고 | `ShowRewarded(placement, cb)`, `TryShowInterstitial()`, `Banner` |
 

@@ -1,0 +1,14 @@
+{
+  "name": "Sudoku.Tests.EditMode",
+  "rootNamespace": "Sudoku.Tests",
+  "references": [ "Sudoku.Core", "Sudoku.Game", "Sudoku.Services", "UnityEngine.TestRunner", "UnityEditor.TestRunner" ],
+  "includePlatforms": [ "Editor" ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [ "nunit.framework.dll" ],
+  "autoReferenced": false,
+  "defineConstraints": [ "UNITY_INCLUDE_TESTS" ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

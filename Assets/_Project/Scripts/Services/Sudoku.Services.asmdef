@@ -1,0 +1,11 @@
+{
+  "name": "Sudoku.Services",
+  "rootNamespace": "Sudoku.Services",
+  "references": [ "Sudoku.Core", "Sudoku.Game" ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": false,
+  "noEngineReferences": false
+}
