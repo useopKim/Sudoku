@@ -1,0 +1,276 @@
+{
+  "entries": [
+    {
+      "key": "diff_easy",
+      "value": "입문"
+    },
+    {
+      "key": "diff_normal",
+      "value": "보통"
+    },
+    {
+      "key": "diff_hard",
+      "value": "어려움"
+    },
+    {
+      "key": "diff_expert",
+      "value": "전문가"
+    },
+    {
+      "key": "tier_bronze",
+      "value": "브론즈"
+    },
+    {
+      "key": "tier_silver",
+      "value": "실버"
+    },
+    {
+      "key": "tier_gold",
+      "value": "골드"
+    },
+    {
+      "key": "tier_platinum",
+      "value": "플래티넘"
+    },
+    {
+      "key": "tier_diamond",
+      "value": "다이아몬드"
+    },
+    {
+      "key": "theme_light",
+      "value": "라이트"
+    },
+    {
+      "key": "theme_dark",
+      "value": "다크"
+    },
+    {
+      "key": "theme_pastel",
+      "value": "파스텔"
+    },
+    {
+      "key": "theme_wood",
+      "value": "클래식 우드"
+    },
+    {
+      "key": "theme_hanji",
+      "value": "한지"
+    },
+    {
+      "key": "tech_nakedsingle",
+      "value": "유일 후보(Naked Single)"
+    },
+    {
+      "key": "tech_hiddensingle",
+      "value": "숨은 싱글(Hidden Single)"
+    },
+    {
+      "key": "tech_nakedpair",
+      "value": "네이키드 페어"
+    },
+    {
+      "key": "tech_pointingclaiming",
+      "value": "포인팅/클레이밍"
+    },
+    {
+      "key": "tech_hiddenpair",
+      "value": "히든 페어"
+    },
+    {
+      "key": "tech_xwing",
+      "value": "X-윙"
+    },
+    {
+      "key": "tech_xywing",
+      "value": "XY-윙"
+    },
+    {
+      "key": "tech_swordfish",
+      "value": "스워드피시"
+    },
+    {
+      "key": "guest",
+      "value": "게스트"
+    },
+    {
+      "key": "resume",
+      "value": "이어하기"
+    },
+    {
+      "key": "best",
+      "value": "최고"
+    },
+    {
+      "key": "avg",
+      "value": "평균"
+    },
+    {
+      "key": "time",
+      "value": "시간"
+    },
+    {
+      "key": "mistakes",
+      "value": "실수"
+    },
+    {
+      "key": "hints",
+      "value": "힌트"
+    },
+    {
+      "key": "streak",
+      "value": "연속 접속"
+    },
+    {
+      "key": "daily_title",
+      "value": "오늘의 도전"
+    },
+    {
+      "key": "result_clear",
+      "value": "클리어!"
+    },
+    {
+      "key": "result_over",
+      "value": "게임 오버"
+    },
+    {
+      "key": "level_up",
+      "value": "레벨 업!"
+    },
+    {
+      "key": "tier_up",
+      "value": "등급 승급!"
+    },
+    {
+      "key": "new_themes",
+      "value": "새 테마 해금: {0}"
+    },
+    {
+      "key": "confirm_title",
+      "value": "새 게임"
+    },
+    {
+      "key": "confirm_abandon",
+      "value": "진행 중인 게임이 사라집니다."
+    },
+    {
+      "key": "toast_ad_not_ready",
+      "value": "광고를 불러오는 중이에요. 잠시 후 다시 시도해 주세요."
+    },
+    {
+      "key": "toast_no_hint",
+      "value": "지금은 힌트를 줄 수 없어요."
+    },
+    {
+      "key": "toast_signin_failed",
+      "value": "로그인하지 못했어요."
+    },
+    {
+      "key": "toast_notes_used",
+      "value": "자동 메모는 한 판에 한 번만 쓸 수 있어요."
+    },
+    {
+      "key": "toast_theme_trial",
+      "value": "이번 실행 동안 체험할 수 있어요."
+    },
+    {
+      "key": "toast_reward",
+      "value": "+{0} EXP"
+    },
+    {
+      "key": "hint_naked_single",
+      "value": "강조된 칸에는 {0} 외에 들어갈 숫자가 없어요."
+    },
+    {
+      "key": "hint_hidden_row",
+      "value": "이 가로줄에서 {0}을(를) 넣을 수 있는 칸은 강조된 칸뿐이에요."
+    },
+    {
+      "key": "hint_hidden_col",
+      "value": "이 세로줄에서 {0}을(를) 넣을 수 있는 칸은 강조된 칸뿐이에요."
+    },
+    {
+      "key": "hint_hidden_box",
+      "value": "이 3×3 칸에서 {0}을(를) 넣을 수 있는 칸은 강조된 칸뿐이에요."
+    },
+    {
+      "key": "hint_advanced",
+      "value": "후보를 줄여 가야 풀리는 칸이에요. 필요한 기법: {0}"
+    },
+    {
+      "key": "hint_prereq",
+      "value": "단, 먼저 {0} 기법으로 후보를 줄여야 보여요."
+    },
+    {
+      "key": "hint_generic",
+      "value": "강조된 칸을 먼저 살펴보세요."
+    },
+    {
+      "key": "theme_equipped",
+      "value": "사용 중"
+    },
+    {
+      "key": "theme_trial_active",
+      "value": "체험 중"
+    },
+    {
+      "key": "theme_locked",
+      "value": "Lv.{0} 달성 시 해금"
+    },
+    {
+      "key": "calendar_claimed",
+      "value": "수령 완료"
+    },
+    {
+      "key": "calendar_claim",
+      "value": "보상 받기 (+{0} EXP)"
+    },
+    {
+      "key": "tut_start",
+      "value": "시작하기"
+    },
+    {
+      "key": "tut_next",
+      "value": "다음"
+    },
+    {
+      "key": "tut_1_title",
+      "value": "스도쿠 규칙"
+    },
+    {
+      "key": "tut_1_body",
+      "value": "9×9 칸을 숫자 1~9로 채워요. 가로줄, 세로줄, 굵은 선으로 나뉜 3×3 칸마다 같은 숫자가 한 번씩만 들어가야 해요."
+    },
+    {
+      "key": "tut_2_title",
+      "value": "숫자 입력"
+    },
+    {
+      "key": "tut_2_body",
+      "value": "빈칸을 누르고 아래 숫자 키를 눌러요. 틀리면 하트가 줄어들고, 하트 3개를 모두 잃으면 게임이 끝나요."
+    },
+    {
+      "key": "tut_3_title",
+      "value": "메모 모드"
+    },
+    {
+      "key": "tut_3_body",
+      "value": "확실하지 않을 땐 ✏ 메모를 켜고 후보 숫자를 작게 적어 두세요. 정답을 넣으면 같은 줄의 메모는 자동으로 지워져요."
+    },
+    {
+      "key": "tut_4_title",
+      "value": "힌트"
+    },
+    {
+      "key": "tut_4_body",
+      "value": "💡 힌트를 누르면 먼저 어떤 칸을 어떻게 풀 수 있는지 알려 줘요. 한 번 더 누르면 정답을 넣어 줘요. 무료 힌트를 다 쓰면 광고를 보고 받을 수 있어요."
+    },
+    {
+      "key": "tut_5_title",
+      "value": "매일 도전"
+    },
+    {
+      "key": "tut_5_body",
+      "value": "오늘의 도전은 매일 같은 퍼즐이 열려요. 연속으로 도전하면 경험치 보너스를 받고, 달력에 스탬프가 쌓여요."
+    }
+  ]
+}

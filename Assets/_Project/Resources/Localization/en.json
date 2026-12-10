@@ -1,0 +1,276 @@
+{
+  "entries": [
+    {
+      "key": "diff_easy",
+      "value": "Easy"
+    },
+    {
+      "key": "diff_normal",
+      "value": "Normal"
+    },
+    {
+      "key": "diff_hard",
+      "value": "Hard"
+    },
+    {
+      "key": "diff_expert",
+      "value": "Expert"
+    },
+    {
+      "key": "tier_bronze",
+      "value": "Bronze"
+    },
+    {
+      "key": "tier_silver",
+      "value": "Silver"
+    },
+    {
+      "key": "tier_gold",
+      "value": "Gold"
+    },
+    {
+      "key": "tier_platinum",
+      "value": "Platinum"
+    },
+    {
+      "key": "tier_diamond",
+      "value": "Diamond"
+    },
+    {
+      "key": "theme_light",
+      "value": "Light"
+    },
+    {
+      "key": "theme_dark",
+      "value": "Dark"
+    },
+    {
+      "key": "theme_pastel",
+      "value": "Pastel"
+    },
+    {
+      "key": "theme_wood",
+      "value": "Classic Wood"
+    },
+    {
+      "key": "theme_hanji",
+      "value": "Hanji"
+    },
+    {
+      "key": "tech_nakedsingle",
+      "value": "Naked Single"
+    },
+    {
+      "key": "tech_hiddensingle",
+      "value": "Hidden Single"
+    },
+    {
+      "key": "tech_nakedpair",
+      "value": "Naked Pair"
+    },
+    {
+      "key": "tech_pointingclaiming",
+      "value": "Pointing / Claiming"
+    },
+    {
+      "key": "tech_hiddenpair",
+      "value": "Hidden Pair"
+    },
+    {
+      "key": "tech_xwing",
+      "value": "X-Wing"
+    },
+    {
+      "key": "tech_xywing",
+      "value": "XY-Wing"
+    },
+    {
+      "key": "tech_swordfish",
+      "value": "Swordfish"
+    },
+    {
+      "key": "guest",
+      "value": "Guest"
+    },
+    {
+      "key": "resume",
+      "value": "Resume"
+    },
+    {
+      "key": "best",
+      "value": "Best"
+    },
+    {
+      "key": "avg",
+      "value": "Avg"
+    },
+    {
+      "key": "time",
+      "value": "Time"
+    },
+    {
+      "key": "mistakes",
+      "value": "Mistakes"
+    },
+    {
+      "key": "hints",
+      "value": "Hints"
+    },
+    {
+      "key": "streak",
+      "value": "Streak"
+    },
+    {
+      "key": "daily_title",
+      "value": "Daily Challenge"
+    },
+    {
+      "key": "result_clear",
+      "value": "Cleared!"
+    },
+    {
+      "key": "result_over",
+      "value": "Game Over"
+    },
+    {
+      "key": "level_up",
+      "value": "Level Up!"
+    },
+    {
+      "key": "tier_up",
+      "value": "Tier Up!"
+    },
+    {
+      "key": "new_themes",
+      "value": "New themes unlocked: {0}"
+    },
+    {
+      "key": "confirm_title",
+      "value": "New Game"
+    },
+    {
+      "key": "confirm_abandon",
+      "value": "Your current game will be lost."
+    },
+    {
+      "key": "toast_ad_not_ready",
+      "value": "The ad is still loading. Please try again shortly."
+    },
+    {
+      "key": "toast_no_hint",
+      "value": "No hint is available right now."
+    },
+    {
+      "key": "toast_signin_failed",
+      "value": "Couldn't sign in."
+    },
+    {
+      "key": "toast_notes_used",
+      "value": "Auto notes can be used once per game."
+    },
+    {
+      "key": "toast_theme_trial",
+      "value": "You can try it until you close the app."
+    },
+    {
+      "key": "toast_reward",
+      "value": "+{0} EXP"
+    },
+    {
+      "key": "hint_naked_single",
+      "value": "The highlighted cell can only be {0}."
+    },
+    {
+      "key": "hint_hidden_row",
+      "value": "In this row, the highlighted cell is the only place for {0}."
+    },
+    {
+      "key": "hint_hidden_col",
+      "value": "In this column, the highlighted cell is the only place for {0}."
+    },
+    {
+      "key": "hint_hidden_box",
+      "value": "In this 3×3 box, the highlighted cell is the only place for {0}."
+    },
+    {
+      "key": "hint_advanced",
+      "value": "This cell needs candidate elimination first. Technique: {0}"
+    },
+    {
+      "key": "hint_prereq",
+      "value": "You first need to eliminate candidates with {0}."
+    },
+    {
+      "key": "hint_generic",
+      "value": "Take a look at the highlighted cell first."
+    },
+    {
+      "key": "theme_equipped",
+      "value": "In use"
+    },
+    {
+      "key": "theme_trial_active",
+      "value": "Trying"
+    },
+    {
+      "key": "theme_locked",
+      "value": "Unlocks at Lv.{0}"
+    },
+    {
+      "key": "calendar_claimed",
+      "value": "Claimed"
+    },
+    {
+      "key": "calendar_claim",
+      "value": "Claim reward (+{0} EXP)"
+    },
+    {
+      "key": "tut_start",
+      "value": "Start"
+    },
+    {
+      "key": "tut_next",
+      "value": "Next"
+    },
+    {
+      "key": "tut_1_title",
+      "value": "Sudoku rules"
+    },
+    {
+      "key": "tut_1_body",
+      "value": "Fill the 9×9 grid with 1–9. Each row, column, and bold-lined 3×3 box must contain every digit exactly once."
+    },
+    {
+      "key": "tut_2_title",
+      "value": "Entering numbers"
+    },
+    {
+      "key": "tut_2_body",
+      "value": "Tap an empty cell, then a number key. A wrong entry costs a heart; lose all 3 and the game ends."
+    },
+    {
+      "key": "tut_3_title",
+      "value": "Notes"
+    },
+    {
+      "key": "tut_3_body",
+      "value": "When unsure, turn on ✏ notes and jot down candidates. Placing a correct digit clears it from the notes of its row, column, and box."
+    },
+    {
+      "key": "tut_4_title",
+      "value": "Hints"
+    },
+    {
+      "key": "tut_4_body",
+      "value": "💡 Hint first shows where and how to solve a cell. Tap again to fill in the answer. When free hints run out, watch an ad for another."
+    },
+    {
+      "key": "tut_5_title",
+      "value": "Daily challenge"
+    },
+    {
+      "key": "tut_5_body",
+      "value": "A new puzzle opens every day, the same for everyone. Keep a streak for bonus EXP and collect stamps on the calendar."
+    }
+  ]
+}

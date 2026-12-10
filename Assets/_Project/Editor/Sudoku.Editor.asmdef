@@ -1,0 +1,10 @@
+{
+  "name": "Sudoku.Editor",
+  "rootNamespace": "Sudoku.EditorTools",
+  "references": [ "Sudoku.Core", "Sudoku.Game", "Sudoku.Services", "Sudoku.UI", "Unity.TextMeshPro", "UnityEngine.UI" ],
+  "includePlatforms": [ "Editor" ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

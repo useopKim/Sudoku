@@ -1,0 +1,11 @@
+{
+  "name": "Sudoku.UI",
+  "rootNamespace": "Sudoku.UI",
+  "references": [ "Sudoku.Core", "Sudoku.Game", "Unity.TextMeshPro", "UnityEngine.UI" ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": false,
+  "noEngineReferences": false
+}
