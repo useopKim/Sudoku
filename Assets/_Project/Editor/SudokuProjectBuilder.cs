@@ -90,8 +90,9 @@ namespace Sudoku.EditorTools
                 t.bgHintTarget = Hex(hintT); t.bgHintUnit = Hex(hintU);
                 t.textGiven = Hex(given); t.textUser = Hex(user); t.textHint = Hex(hint); t.textError = Hex(error); t.textNote = Hex(note);
                 t.lineThin = Hex(thin); t.lineThick = Hex(thick);
-                AssetDatabase.CreateAsset(t, Root + "/Themes/Theme_" + id + ".asset");
-                return t;
+                string path = Root + "/Themes/Theme_" + id + ".asset";
+                AssetDatabase.CreateAsset(t, path); AssetDatabase.SaveAssets();
+                return AssetDatabase.LoadAssetAtPath<ThemeData>(path) ?? t;      // 디스크에 저장된 에셋 참조로 연결(씬 직렬화 안정화)
             }
             return new[]
             {
@@ -106,8 +107,9 @@ namespace Sudoku.EditorTools
         static BalanceConfigAsset BuildBalance()
         {
             var b = ScriptableObject.CreateInstance<BalanceConfigAsset>();
-            AssetDatabase.CreateAsset(b, Root + "/Data/BalanceConfig.asset");
-            return b;
+            const string path = Root + "/Data/BalanceConfig.asset";
+            AssetDatabase.CreateAsset(b, path); AssetDatabase.SaveAssets();
+            return AssetDatabase.LoadAssetAtPath<BalanceConfigAsset>(path) ?? b;
         }
 
         // ───────── 프리팹 ─────────
@@ -176,7 +178,7 @@ namespace Sudoku.EditorTools
             var canvas = canvasGo.GetComponent<Canvas>(); canvas.renderMode = RenderMode.ScreenSpaceOverlay;
             var scaler = canvasGo.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize; scaler.referenceResolution = new Vector2(1080, 1920);
-            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight; scaler.matchWidthOrHeight = 0.5f;
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;   // 캔버스가 항상 1080×1920 이상 → 좁은 화면(폴드 커버)에서도 좌우가 잘리지 않음
             var canvasRt = (RectTransform)canvasGo.transform;
 
             Img(Stretch(Rect("Background", canvasRt)), Bg);                                        // 노치 영역까지 배경색

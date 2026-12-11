@@ -10,8 +10,9 @@ namespace Sudoku.EditorTools
     {
         public static LobbyPanel Build(RectTransform parent)
         {
-            var rt = Stretch(Rect("LobbyPanel", parent));
-            var panel = rt.gameObject.AddComponent<LobbyPanel>();
+            var root = Stretch(Rect("LobbyPanel", parent));
+            var panel = root.gameObject.AddComponent<LobbyPanel>();
+            var rt = Column(root);                       // 폭 1080 중앙 컬럼 (넓은 화면에서도 요소가 흩어지지 않게)
 
             // ── 상단 바: 닉네임 / 등급 / 레벨 / 경험치 ──
             var nickname = Txt(rt, "Nickname", "게스트", 40, Ink, TextAlignmentOptions.Left, true); TopLeft(Rt(nickname), 40, 30, 520, 60);
@@ -23,12 +24,16 @@ namespace Sudoku.EditorTools
             var expBar = Bar(rt, "ExpBar", Muted, Primary); TopCenter(Rt(expBar), 195, 1000, 26);
             var expText = Txt(rt, "ExpText", "0 / 102", 28, InkSub, TextAlignmentOptions.Right); TopCenter(Rt(expText), 228, 1000, 40);
 
+            // 가운데 블록(타이틀/오늘의 도전/이어하기/새 게임): 상단 바와 하단 네비 사이의 세로 중앙
+            var mid = Stretch(Rect("Main", rt), 0, 200, 0, 280);
+            var grp = Center(Rect("Group", mid), 0, 0, 1000, 860);
+
             // ── 타이틀 ──
-            var title = Txt(rt, "Title", "SUDOKU", 130, Primary, TextAlignmentOptions.Center, true); TopCenter(Rt(title), 330, 900, 170);
-            var sub = Txt(rt, "Subtitle", "매일 한 판, 두뇌 운동", 34, InkSub); TopCenter(Rt(sub), 500, 900, 60);
+            var title = Txt(grp, "Title", "SUDOKU", 130, Primary, TextAlignmentOptions.Center, true); TopCenter(Rt(title), 0, 900, 170);
+            var sub = Txt(grp, "Subtitle", "매일 한 판, 두뇌 운동", 34, InkSub); TopCenter(Rt(sub), 170, 900, 60);
 
             // ── 오늘의 도전 카드 ──
-            var cardRt = TopCenter(Rect("DailyCard", rt), 600, 900, 210);
+            var cardRt = TopCenter(Rect("DailyCard", grp), 270, 900, 210);
             var cardImg = Img(cardRt, PrimaryDark, rounded: true, raycast: true);
             var cardBtn = cardRt.gameObject.AddComponent<Button>(); cardBtn.targetGraphic = cardImg;
             var daily = cardRt.gameObject.AddComponent<DailyCard>();
@@ -40,8 +45,8 @@ namespace Sudoku.EditorTools
             Wire.Obj(daily, "info", info); Wire.Obj(daily, "streak", streak); Wire.Obj(daily, "doneMark", done); Wire.Obj(daily, "pulse", pulse);
 
             // ── 이어하기 / 새 게임 ──
-            var resume = Btn(rt, "Resume", "이어하기", Card, Ink, 38, out var resumeLabel); TopCenter(Rt(resume), 850, 900, 130);
-            var newGame = Btn(rt, "NewGame", "새 게임 시작", Primary, Color.white, 54); TopCenter(Rt(newGame), 1010, 900, 170);
+            var resume = Btn(grp, "Resume", "이어하기", Card, Ink, 38, out var resumeLabel); TopCenter(Rt(resume), 520, 900, 130);
+            var newGame = Btn(grp, "NewGame", "새 게임 시작", Primary, Color.white, 54); TopCenter(Rt(newGame), 680, 900, 170);
 
             // ── 하단 네비게이션 (업적 / 순위 / 테마 / 달력 / 통계) ──
             string[] labels = { "업적", "순위", "테마", "달력", "통계" };

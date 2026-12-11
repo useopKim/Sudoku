@@ -81,8 +81,10 @@ Assets/_Project/
 │   │   └── Sudoku.Services.asmdef
 │   └── UI
 │       ├── Common
+│       │   ├── Blocker.cs
 │       │   ├── ConfirmPopup.cs
 │       │   ├── Loc.cs
+│       │   ├── LocalizedText.cs
 │       │   ├── ThemeData.cs
 │       │   ├── ThemeManager.cs
 │       │   └── Toast.cs
@@ -123,6 +125,7 @@ Assets/_Project/
         ├── CoreTests.cs
         ├── FeatureTests.cs
         ├── GameTests.cs
+        ├── ScriptNamingTests.cs
         └── Sudoku.Tests.EditMode.asmdef
 ```
 
@@ -133,6 +136,7 @@ Assets/_Project/
 | `AppContext` → **`GameContext`** | `System.AppContext`와 이름 충돌(CS0104) |
 | `CloudMerge`를 Services → **Game** | `GameFlow`(로그인 직후 병합)와 `GpgsService`(충돌 콜백)가 모두 사용하는 순수 로직 |
 | `PlayBoard`를 Game → **Core** | 명령(Command)이 보드를 조작하므로 Core 내부에 있어야 Unity 비의존 유지 |
+| `Blocker`를 `Toast.cs`에서 `Blocker.cs`로, `LocalizedText`를 `Loc.cs`에서 `LocalizedText.cs`로 분리 | MonoBehaviour는 **클래스 이름 = 파일 이름**이어야 씬이 스크립트를 찾는다(어긋나면 "referenced script (Unknown) is missing"). `ScriptNamingTests`가 자동 점검 |
 | `ReviveePopup` → `RevivePopup`, 추가: `PausePopup`, `ConfirmPopup`, `SettingsPopup`, `StatsPopup`, `ThemeData`, `Loc`, `PuzzlePool`, `BalanceConfig(+Asset)` | 일시정지/확인/설정 팝업 및 현지화·밸런스 분리 |
 | Meta: `ThemePanel`/`CalendarPanel`/`TutorialPanel` → **`ThemePopup`/`CalendarPopup`/`TutorialPopup`** (패널이 아닌 팝업), 추가: `ThemeManager`, `ThemeRules`, `DailyCalendar`, `HintBubble`, `HintText` | 로비 위에 겹쳐 열리는 보조 화면이라 팝업 스택으로 처리 |
 

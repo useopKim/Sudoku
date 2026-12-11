@@ -78,6 +78,18 @@ namespace Sudoku.EditorTools
             return rt;
         }
 
+        /// <summary>
+        /// 화면 내용을 담는 가운데 고정폭 컬럼(기본 1080). 캔버스가 더 넓어져도(폴드 펼침/태블릿) 내용이 양 끝으로 흩어지지 않고,
+        /// 정확히 1080 폭인 화면에서는 전체 폭과 같다. 세로는 부모를 꽉 채운다(위/아래 inset 조정 가능).
+        /// </summary>
+        public static RectTransform Column(RectTransform parent, string name = "Column", float width = 1080f)
+        {
+            var rt = Rect(name, parent);
+            rt.anchorMin = new Vector2(0.5f, 0f); rt.anchorMax = new Vector2(0.5f, 1f); rt.pivot = new Vector2(0.5f, 0.5f);
+            rt.sizeDelta = new Vector2(width, 0f); rt.anchoredPosition = Vector2.zero;
+            return rt;
+        }
+
         public static RectTransform Rt(Component c) => (RectTransform)c.transform;
 
         // ───────── 그래픽 ─────────

@@ -10,21 +10,27 @@ namespace Sudoku.EditorTools
     {
         /// <summary>
         /// 세로 1080×1920 기준 레이아웃 (ContentRoot 기준 좌표):
-        /// 상단 HUD(0~150) → 보드 1000×1000(170~1170) → 힌트 말풍선(1185~1350) → 자동 완성(1365~1455)
-        /// 하단에서 위로: 키패드(20~170) → 툴바(190~330). ContentRoot의 하단 inset을 배너 높이만큼 올려 배너와 겹치지 않게 한다.
+        /// 상단 HUD(0~160) / 하단 툴바·키패드(0~350) 고정, 그 사이 Middle 영역 중앙에 BoardGroup(보드 1000 + 말풍선 + 자동 완성 = 1290).
+        /// ContentRoot의 하단 inset을 배너 높이만큼 올려 배너와 겹치지 않게 한다.
         /// </summary>
         public static GamePanel Build(RectTransform parent, Canvas canvas, CellView cellPrefab, ThemeData defaultTheme)
         {
             var rt = Stretch(Rect("GamePanel", parent));
             var panel = rt.gameObject.AddComponent<GamePanel>();
-            var content = Stretch(Rect("ContentRoot", rt));
+            var content = Column(rt, "ContentRoot");      // 폭 1080 중앙 컬럼. 하단 inset(offsetMin.y)이 배너 높이만큼 올라간다
 
             var hud = BuildHud(content);
-            var board = BuildBoard(content, cellPrefab, defaultTheme, out var pauseCover);
-            var bubble = BuildHintBubble(content);
 
-            var auto = Btn(content, "AutoCompleteButton", "자동 완성", Success, Color.white, 42);
-            TopCenter(Rt(auto), 1365, 520, 90);
+            // 중앙 영역: HUD 아래 ~ 툴바 위. 보드+힌트 말풍선+자동 완성을 한 묶음으로 세로 중앙에 둔다
+            // (세로로 아주 긴 화면에서 위/아래로 몰리지 않고, 1920 기준에서는 기존 배치와 동일)
+            var middle = Stretch(Rect("Middle", content), 0, 350, 0, 170);
+            var group = Center(Rect("BoardGroup", middle), 0, 0, 1000, 1290);
+
+            var board = BuildBoard(group, cellPrefab, defaultTheme, out var pauseCover);
+            var bubble = BuildHintBubble(group);
+
+            var auto = Btn(group, "AutoCompleteButton", "자동 완성", Success, Color.white, 42);
+            TopCenter(Rt(auto), 1195, 520, 90);
             var autoComp = auto.gameObject.AddComponent<AutoCompleteButton>();
 
             var toolbar = BuildToolbar(content);
@@ -55,7 +61,7 @@ namespace Sudoku.EditorTools
 
         static BoardView BuildBoard(RectTransform content, CellView cellPrefab, ThemeData theme, out GameObject pauseCover)
         {
-            var rt = TopCenter(Rect("Board", content), 170, 1000, 1000);
+            var rt = TopCenter(Rect("Board", content), 0, 1000, 1000);
             Img(rt, Card);
             var view = rt.gameObject.AddComponent<BoardView>();
 
@@ -76,7 +82,7 @@ namespace Sudoku.EditorTools
 
         static HintBubble BuildHintBubble(RectTransform content)
         {
-            var host = TopCenter(Rect("HintBubble", content), 1185, 980, 165);
+            var host = TopCenter(Rect("HintBubble", content), 1015, 980, 165);
             var hb = host.gameObject.AddComponent<HintBubble>();
             var bubble = Stretch(Rect("Bubble", host)); Img(bubble, HintBg, rounded: true, raycast: true);
 

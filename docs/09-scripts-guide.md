@@ -37,7 +37,7 @@
 ### 빌더가 만드는 것
 | 종류 | 경로 | 내용 |
 | :-- | :-- | :-- |
-| 씬 | `Scenes/Boot.unity`, `Scenes/Main.unity` | 카메라/EventSystem/Canvas(1080×1920, Match 0.5)/SafeArea/로비/게임/팝업 11종/토스트/블로커/UIManager/ThemeManager. Build Settings에 Boot(0), Main(1) 자동 등록 |
+| 씬 | `Scenes/Boot.unity`, `Scenes/Main.unity` | 카메라/EventSystem/Canvas(1080×1920 기준, Expand)/SafeArea/로비/게임/팝업 11종/토스트/블로커/UIManager/ThemeManager. Build Settings에 Boot(0), Main(1) 자동 등록 |
 | 프리팹 | `Prefabs/SudokuCell`, `ThemeItem`, `CalendarDay` | 셀(TMP 2개), 테마 카드, 달력 날짜 |
 | 테마 | `Themes/Theme_light·dark·pastel·wood·hanji.asset` | 팔레트 5종 (색은 에셋에서 자유롭게 수정) |
 | 밸런스 | `Data/BalanceConfig.asset` | `BalanceSettings` 기본값 |
@@ -126,6 +126,26 @@ SudokuCell  [Image(raycast ON, 투명 가능), CellView]
 | `CalendarPopup` | `monthTitle, progress, claimLabel, prev, next, claim, close, grid, dayPrefab` | 달력 (`grid`는 7열 GridLayoutGroup) |
 | `CalendarDayView` | `day, stamp, todayMark` | 날짜 셀 프리팹 |
 | `TutorialPopup` | `title, body, pageLabel, nextLabel, pageVisuals[](선택), next, skip` | 튜토리얼 |
+
+## 4.5 기기별 해상도 대응 (폴드/태블릿 포함)
+
+**증상:** 해상도를 딱 맞춘 화면은 정상인데 폴드5 등에서 좌우가 잘린다.
+**원인:** 레이아웃의 보드·툴바·키패드는 폭 1000~1080 **고정**인데, Canvas Scaler가 `Match 0.5`면 폭이 좁은 화면에서 캔버스 폭이 1080보다 작아진다. (폴드5 커버 904×2316 → 캔버스 폭 약 899 → 보드가 좌우 50씩 잘림. 빌더 좌표 계산으로 재현함)
+
+| 조정 부분 | 이전 | 현재(빌더 반영) | 기존 씬에서 직접 고치려면 |
+| :-- | :-- | :-- | :-- |
+| **Canvas Scaler** (가장 중요) | Screen Match Mode = Match Width Or Height (0.5) | **Expand** | `Canvas` 선택 → Canvas Scaler → *Screen Match Mode* = **Expand** (이것만으로 좌우 잘림은 해결) |
+| 화면 내용 폭 | SafeAreaRoot 전체 폭 기준 (넓은 화면에서 양 끝으로 흩어짐) | LobbyPanel / GamePanel 아래에 **폭 1080 중앙 컬럼**(`Column`, 게임은 `ContentRoot`) | 패널의 자식들을 폭 1080, 가로 중앙 앵커의 RectTransform 아래로 옮김 |
+| 세로로 긴 화면(커버 2316 등) | 보드가 위, 툴바가 아래에 붙어 가운데가 휑함 | 보드+말풍선+자동 완성을 `Middle/BoardGroup`으로 묶어 **세로 중앙**, 로비 가운데 블록(`Main/Group`)도 중앙 | 해당 오브젝트들을 `Middle`(상단 170 / 하단 350 inset) 아래 중앙 앵커로 이동 |
+| 노치/펀치홀 | `SafeAreaFitter` | 동일 (화면 크기/Safe Area 변경을 매 프레임 감지 → 접기/펼치기 중에도 갱신) | — |
+| 팝업 | 고정 크기 창을 중앙 배치 | 동일 (모든 창 높이 ≤ 1440 < 1920 이므로 Expand에서 항상 들어감) | — |
+
+**Expand 모드 결과 (캔버스 크기 / 화면):** 기준폰 1080×1920 → 1080×1920, 폴드5 커버 → 1080×2767(세로 여유), 폴드5 펼침 → 1599×1920(가로 여유). 비교 이미지는 [ui-wireframe.html](ui-wireframe.html) 하단.
+
+**Unity/Android 설정 (확인 필요):**
+- `Project Settings > Player > Android > Resolution and Presentation`: Default Orientation = Portrait(또는 Auto Rotation 중 Portrait만 허용). 큰 화면에서 앱을 창/레터박스로 보여줄지는 **Resizable Window 옵션(버전에 따라 위치/유무 다름)** 과 기기 설정에 따라 달라지므로 폴드 펼침 상태에서 직접 확인한다.
+- 접기/펼치기 중 해상도가 바뀌어도 Canvas Scaler와 `SafeAreaFitter`가 따라간다. 단 **AdMob 적응형 배너는 생성 시점의 폭**으로 만들어지므로, 펼치기/접기 직후에는 배너가 이전 폭일 수 있다(필요하면 배너를 파기 후 재생성하는 처리를 `AdMobService`에 추가).
+- 보드 셀 크기는 보드 폭(1000 고정)에서 계산되므로 화면 크기가 바뀌어도 다시 계산할 필요 없다.
 
 ## 5. 리소스
 
