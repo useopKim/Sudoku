@@ -16,9 +16,10 @@ namespace Sudoku.EditorTools
             return new Color(Part(0) / 255f, Part(1) / 255f, Part(2) / 255f, h.Length >= 9 ? Part(3) / 255f : 1f);
         }
 
-        public static readonly Color Bg = Hex("#F3F5F9"), Card = Hex("#FFFFFF"), Primary = Hex("#3B6FE0"), PrimaryDark = Hex("#2C55B3"),
-            Ink = Hex("#1F2430"), InkSub = Hex("#6B7385"), Accent = Hex("#F2B134"), Danger = Hex("#E5484D"), Success = Hex("#2FA96B"),
-            Warn = Hex("#F08A24"), Line = Hex("#D5DAE3"), Muted = Hex("#E7EAF1"), Dim = new Color(0f, 0f, 0f, 0.6f), HintBg = Hex("#FFF4CC");
+        // 팔레트는 UiStyle(디자인 토큰)에서 가져온다. 이름은 기존 빌더 코드와의 호환을 위해 유지.
+        public static readonly Color Bg = UiStyle.Bg, Card = UiStyle.Surface, Primary = UiStyle.Primary, PrimaryDark = UiStyle.PrimaryDeep,
+            Ink = UiStyle.Ink, InkSub = UiStyle.InkSub, Accent = UiStyle.Accent, Danger = UiStyle.Danger, Success = UiStyle.Success,
+            Warn = UiStyle.Warn, Line = UiStyle.Line, Muted = UiStyle.SurfaceAlt, Dim = UiStyle.Dim, HintBg = UiStyle.HintBg;
 
         /// <summary>한글 폰트(있으면). Assets/_Project/Fonts 에 TMP Font Asset 을 만들어 두면 자동 적용된다.</summary>
         public static TMP_FontAsset Font;
@@ -184,6 +185,16 @@ namespace Sudoku.EditorTools
             p.arraySize = values.Length;
             for (int i = 0; i < values.Length; i++) p.GetArrayElementAtIndex(i).colorValue = values[i];
             so.ApplyModifiedPropertiesWithoutUndo();
+        }
+
+        public static void Flt(UnityEngine.Object target, string field, float value)
+        {
+            var so = new SerializedObject(target); Find(so, target, field).floatValue = value; so.ApplyModifiedPropertiesWithoutUndo();
+        }
+
+        public static void Col(UnityEngine.Object target, string field, Color value)
+        {
+            var so = new SerializedObject(target); Find(so, target, field).colorValue = value; so.ApplyModifiedPropertiesWithoutUndo();
         }
 
         public static void Str(UnityEngine.Object target, string field, string value)

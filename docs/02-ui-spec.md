@@ -1,6 +1,6 @@
 # 02. UI 명세 (UI Spec)
 
-> 이 명세의 화면은 에디터 빌더(`Sudoku > 1. Build All`)가 자동 생성합니다 → [09-scripts-guide §2](09-scripts-guide.md). 생성될 화면 미리보기: [ui-wireframe.html](ui-wireframe.html)
+> 이 명세의 화면은 에디터 빌더(`Sudoku > 1. Build All`)가 자동 생성합니다 → [09-scripts-guide §2](09-scripts-guide.md). 생성될 화면 미리보기: [ui-wireframe.html](ui-wireframe.html) · 스타일(색/모서리/그림자/메모 글자) 조정: [10-ui-style.md](10-ui-style.md)
 
 [← README](../README.md)
 

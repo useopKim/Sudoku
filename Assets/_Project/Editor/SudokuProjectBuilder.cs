@@ -34,8 +34,45 @@ namespace Sudoku.EditorTools
             public bool Ok => Issues.Count == 0;
         }
 
-        [MenuItem("Sudoku/1. Build All (에셋 + 프리팹 + 씬)")]
+        [MenuItem("Sudoku/1. Build All (처음 한 번만: 씬을 새로 만듭니다)")]
         public static void BuildAllMenu() => BuildAll(interactive: true);
+
+        /// <summary>
+        /// 연결(SerializeField)을 그대로 두고 겉모습만 바꾼다: 테마 팔레트, 프리팹(메모 글자 포함), 열려 있는 Main 씬의 색·둥근 모서리·그림자·글자.
+        /// 몇 번을 실행해도 안전하다(장식 오브젝트는 Deco_/Shadow_ 이름으로 재사용).
+        /// </summary>
+        [MenuItem("Sudoku/3. Apply Style (연결 유지, 겉모습만 변경)")]
+        public static void ApplyStyleMenu()
+        {
+            if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+            var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+            var roots = scene.GetRootGameObjects();
+            if (!roots.Any(g => g.name == "Canvas") && System.IO.File.Exists(MainScenePath))
+            {
+                scene = EditorSceneManager.OpenScene(MainScenePath); roots = scene.GetRootGameObjects();       // Main 씬이 아니면 Main 씬을 열어 적용
+            }
+            Backup(MainScenePath, "before_style");
+            SudokuStyler.ApplyAll(roots);
+            var issues = UiValidator.Run(roots);
+            EditorSceneManager.MarkSceneDirty(scene); EditorSceneManager.SaveScene(scene);
+            AssetDatabase.SaveAssets(); AssetDatabase.Refresh();
+            string msg = "스타일 적용 완료 (씬 연결은 변경하지 않음)." + (issues.Count == 0 ? "\n연결 점검: 이상 없음" : "\n미연결 항목 " + issues.Count + "개 — Console 확인")
+                       + (SudokuStyler.Log.Count > 0 ? "\n건너뛴 항목 " + SudokuStyler.Log.Count + "개 — Console 확인" : "");
+            foreach (var l in SudokuStyler.Log) Debug.LogWarning("[Sudoku] " + l);
+            foreach (var i in issues) Debug.LogWarning("[Sudoku] " + i);
+            Debug.Log("[Sudoku] " + msg);
+            EditorUtility.DisplayDialog("Sudoku Style", msg, "확인");
+        }
+
+        /// <summary>덮어쓰기 전에 Scenes/Backup 으로 복사본을 남긴다.</summary>
+        static void Backup(string assetPath, string tag)
+        {
+            if (!System.IO.File.Exists(assetPath)) return;
+            string dir = Root + "/Scenes/Backup";
+            if (!AssetDatabase.IsValidFolder(dir)) AssetDatabase.CreateFolder(Root + "/Scenes", "Backup");
+            string name = System.IO.Path.GetFileNameWithoutExtension(assetPath) + "_" + tag + "_" + DateTime.Now.ToString("yyyyMMdd_HHmmss") + ".unity";
+            AssetDatabase.CopyAsset(assetPath, dir + "/" + name);
+        }
 
         [MenuItem("Sudoku/2. Validate Current Scene (연결 점검)")]
         public static void ValidateMenu()
@@ -49,6 +86,10 @@ namespace Sudoku.EditorTools
         {
             var report = new Report();
             if (interactive && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return report;   // 열려 있는 씬의 미저장 변경 보호
+            bool exists = System.IO.File.Exists(MainScenePath) || System.IO.File.Exists(BootScenePath);
+            if (interactive && exists && !EditorUtility.DisplayDialog("Sudoku Builder",
+                "Boot/Main 씬이 이미 있습니다. 계속하면 씬이 새로 만들어져 직접 연결한 내용이 사라집니다 (기존 씬은 Scenes/Backup 에 복사).\n\n겉모습만 바꾸려면 '3. Apply Style' 을 사용하세요. 계속할까요?", "새로 만들기")) return report;
+            Backup(MainScenePath, "before_build"); Backup(BootScenePath, "before_build");
             Init();
             EnsureFolders();
 
@@ -58,6 +99,7 @@ namespace Sudoku.EditorTools
             var themes = BuildThemes(); report.Themes = themes.Length;
             var balance = BuildBalance();
             var cell = BuildCellPrefab(); var themeItem = BuildThemeItemPrefab(); var day = BuildCalendarDayPrefab(); report.Prefabs = 3;
+            SudokuStyler.StylePrefabs();                                         // 둥근 모서리/메모 글자 등 겉모습
             report.Issues.AddRange(UiValidator.Run(new[] { cell.gameObject, themeItem.gameObject, day.gameObject }));
 
             report.Issues.AddRange(BuildMainScene(themes, cell, themeItem, day)); report.Scenes++;
@@ -82,26 +124,15 @@ namespace Sudoku.EditorTools
         // ───────── 테마 / 밸런스 에셋 ─────────
         static ThemeData[] BuildThemes()
         {
-            ThemeData Make(string id, string bg, string sel, string region, string same, string err, string hintT, string hintU,
-                           string given, string user, string hint, string error, string note, string thin, string thick)
+            var list = new List<ThemeData>();
+            foreach (var p in UiStyle.Themes)
             {
-                var t = ScriptableObject.CreateInstance<ThemeData>();
-                t.id = id; t.bg = Hex(bg); t.bgSelected = Hex(sel); t.bgRegion = Hex(region); t.bgSameNumber = Hex(same); t.bgError = Hex(err);
-                t.bgHintTarget = Hex(hintT); t.bgHintUnit = Hex(hintU);
-                t.textGiven = Hex(given); t.textUser = Hex(user); t.textHint = Hex(hint); t.textError = Hex(error); t.textNote = Hex(note);
-                t.lineThin = Hex(thin); t.lineThick = Hex(thick);
-                string path = Root + "/Themes/Theme_" + id + ".asset";
+                var t = ScriptableObject.CreateInstance<ThemeData>(); UiStyle.Apply(t, p);
+                string path = Root + "/Themes/Theme_" + p.Id + ".asset";
                 AssetDatabase.CreateAsset(t, path); AssetDatabase.SaveAssets();
-                return AssetDatabase.LoadAssetAtPath<ThemeData>(path) ?? t;      // 디스크에 저장된 에셋 참조로 연결(씬 직렬화 안정화)
+                list.Add(AssetDatabase.LoadAssetAtPath<ThemeData>(path) ?? t);      // 디스크에 저장된 에셋 참조로 연결(씬 직렬화 안정화)
             }
-            return new[]
-            {
-                Make("light",  "#FFFFFF", "#A6CCFF", "#E6EDFA", "#C7E0FF", "#FFD1D1", "#FFEB8C", "#FFF8D1", "#1A1B1F", "#1A59D9", "#D99E0D", "#D92626", "#8A8FA0CC", "#BFC4CF", "#333847"),
-                Make("dark",   "#232833", "#3C5A99", "#2C3340", "#34476B", "#5A2A30", "#6B5A1F", "#3E3920", "#E8ECF4", "#7FB0FF", "#F2B134", "#FF7A80", "#9AA3B5CC", "#4A5263", "#AEB6C8"),
-                Make("pastel", "#FFF8F5", "#FFD6E0", "#FFEAF0", "#E1ECFF", "#FFC9C9", "#FFE9A8", "#FFF3D1", "#4A3F55", "#7A5CC8", "#E59A2E", "#E0505A", "#A998B8CC", "#EBD5DC", "#9C8AA8"),
-                Make("wood",   "#F3E2C7", "#E0B77A", "#EAD3AE", "#DDBA8A", "#EBB4A8", "#F5D77A", "#F7E6B5", "#4A2F17", "#1F5E8C", "#B8741A", "#B3261E", "#7A5A38CC", "#C9AE82", "#6B4A26"),
-                Make("hanji",  "#F7F1E3", "#D8E4D0", "#EFE8D5", "#E3DFC0", "#EBC4BC", "#F1DC95", "#F6EBC2", "#2B2B2B", "#7A1F1F", "#A8761B", "#B3261E", "#8A8270CC", "#BFB49A", "#3A3226"),
-            };
+            return list.ToArray();
         }
 
         static BalanceConfigAsset BuildBalance()
@@ -125,8 +156,8 @@ namespace Sudoku.EditorTools
             var rt = Rect("SudokuCell", null); rt.sizeDelta = new Vector2(1000f / 9f, 1000f / 9f);
             var bg = Img(rt, Color.white, raycast: true);
             var view = rt.gameObject.AddComponent<CellView>();
-            var value = Txt(rt, "Value", "", 58, Ink, TextAlignmentOptions.Center, true);
-            var notes = Txt(rt, "Notes", "", 21, InkSub, TextAlignmentOptions.Center); Stretch(Rt(notes), 4, 4, 4, 4);   // 3×3 메모(rich text, mspace)
+            var value = Txt(rt, "Value", "", UiStyle.ValueFontSize, Ink, TextAlignmentOptions.Center, true);
+            var notes = Txt(rt, "Notes", "", UiStyle.NotesFontSize, InkSub, TextAlignmentOptions.Center, true); Stretch(Rt(notes), UiStyle.NotesInset, UiStyle.NotesInset, UiStyle.NotesInset, UiStyle.NotesInset);   // 3×3 메모(rich text, mspace)
             Wire.Obj(view, "bg", bg); Wire.Obj(view, "value", value); Wire.Obj(view, "notes", notes);
             return SavePrefab<CellView>(rt.gameObject, CellPrefabPath);
         }
@@ -202,6 +233,7 @@ namespace Sudoku.EditorTools
             var uiGo = new GameObject("UIManager"); var ui = uiGo.AddComponent<UIManager>();
             Wire.Arr(ui, "panels", lobby, game); Wire.Arr(ui, "popups", popups);
 
+            SudokuStyler.StyleScene(scene.GetRootGameObjects());               // 구조는 위에서 만들고, 겉모습은 스타일러가 입힌다
             var issues = UiValidator.Run(scene.GetRootGameObjects());
             EditorSceneManager.SaveScene(scene, MainScenePath);
             return issues;

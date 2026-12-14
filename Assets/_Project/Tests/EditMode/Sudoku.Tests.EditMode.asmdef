@@ -1,7 +1,7 @@
 {
   "name": "Sudoku.Tests.EditMode",
   "rootNamespace": "Sudoku.Tests",
-  "references": [ "Sudoku.Core", "Sudoku.Game", "Sudoku.Services", "UnityEngine.TestRunner", "UnityEditor.TestRunner" ],
+  "references": [ "Sudoku.Core", "Sudoku.Game", "Sudoku.Services", "Sudoku.Editor", "UnityEngine.TestRunner", "UnityEditor.TestRunner" ],
   "includePlatforms": [ "Editor" ],
   "excludePlatforms": [],
   "allowUnsafeCode": false,

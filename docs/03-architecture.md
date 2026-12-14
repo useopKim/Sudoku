@@ -18,7 +18,10 @@ Assets/_Project/
 │   ├── PopupBuilder.cs
 │   ├── Sudoku.Editor.asmdef
 │   ├── SudokuProjectBuilder.cs
+│   ├── SudokuStyler.cs
 │   ├── UiKit.cs
+│   ├── UiSprites.cs
+│   ├── UiStyle.cs
 │   └── UiValidator.cs
 ├── Resources
 │   └── Localization
@@ -126,6 +129,7 @@ Assets/_Project/
         ├── FeatureTests.cs
         ├── GameTests.cs
         ├── ScriptNamingTests.cs
+        ├── StyleTests.cs
         └── Sudoku.Tests.EditMode.asmdef
 ```
 

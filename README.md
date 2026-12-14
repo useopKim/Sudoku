@@ -13,6 +13,7 @@ Unity 기반 모바일 스도쿠 게임의 **기준 문서(허브)** 입니다. 
 | [07-ads-monetization.md](docs/07-ads-monetization.md) | AdMob 배치 전략, 동의(UMP), 빈도 제어, 수익 지표, IAP(광고 제거) |
 | [08-release-checklist.md](docs/08-release-checklist.md) | QA, Play Console, 정책·심사, 출시 전 체크리스트 |
 | [ui-wireframe.html](docs/ui-wireframe.html) | 자동 생성될 13개 화면의 와이어프레임 미리보기 (브라우저로 열기) |
+| [10-ui-style.md](docs/10-ui-style.md) | **UI 스타일 적용(연결 유지)**, 메모 숫자 조정 값, 디자인 토큰 |
 | [09-scripts-guide.md](docs/09-scripts-guide.md) | **구현 스크립트 적용 가이드**: 씬/프리팹 연결, 스크립팅 심볼, 검증 결과, 미구현 목록 (`Assets/_Project/` 포함) |
 
 ---

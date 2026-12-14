@@ -25,13 +25,13 @@
    - 한글 TTF 준비 (예: Noto Sans KR, 나눔고딕 — 둘 다 무료 상용 가능 라이선스인지 확인)
    - `Window > TextMeshPro > Font Asset Creator` → Source Font File 지정 → **Atlas Population Mode = Dynamic**, Multi Atlas Textures 체크 → Generate → Save
    - 저장 경로: `Assets/_Project/Fonts/KoreanFont SDF.asset` (이 이름/경로면 빌더가 모든 텍스트에 자동 적용)
-4. 메뉴 **`Sudoku > 1. Build All (에셋 + 프리팹 + 씬)`** 실행 → 완료 대화상자에 "연결 점검 통과"가 뜨면 성공
+4. **(처음 한 번만)** 메뉴 **`Sudoku > 1. Build All`** 실행 → 완료 대화상자에 "연결 점검 통과"가 뜨면 성공
 5. `Project Settings > Player > Active Input Handling` 을 **Both** (또는 Input Manager(Old))로 설정 (UI 입력/뒤로가기에 구 Input 사용)
 6. `Scenes/Boot.unity` 를 열고 Play → Mock 광고/GPGS로 전체 흐름이 동작
 7. Test Runner → EditMode → 전체 실행 (생성기 테스트는 수 초 소요)
 8. 플러그인 임포트 후 §3의 심볼 활성화
 
-> **다시 실행해도 됩니다.** 같은 경로의 에셋/씬을 덮어씁니다. 씬을 직접 편집했다면 먼저 복사본을 만들어 두세요. 한글 폰트를 나중에 만들었다면 폰트 저장 후 Build All을 다시 실행하면 됩니다.
+> **Build All은 처음 한 번만 사용하세요.** 같은 경로의 씬을 새로 만들어 직접 연결한 내용이 사라집니다(실행 전 확인창 + `Scenes/Backup` 자동 백업). 이후 디자인/값 수정은 **`3. Apply Style`**(연결 유지)로 합니다 → [10-ui-style.md](10-ui-style.md). 한글 폰트를 나중에 만든 경우에는 폰트 에셋 저장 후 Text 의 Font Asset 만 교체하면 됩니다(Build All 재실행 불필요).
 > `Sudoku > 2. Validate Current Scene` 은 열려 있는 씬에서 **비어 있는 [SerializeField] 연결**을 찾아 Console에 표시합니다 (수동 편집 후 점검용).
 
 ### 빌더가 만드는 것
