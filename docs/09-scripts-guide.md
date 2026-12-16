@@ -151,7 +151,7 @@ SudokuCell  [Image(raycast ON, 투명 가능), CellView]
 
 | 경로 | 내용 |
 | :-- | :-- |
-| `Resources/Localization/ko.json`, `en.json` | **프로젝트에 포함됨(68개 키)**. `{"entries":[{"key":..,"value":..}]}` 형식, 첫 사용 시 설정 언어(기본 ko)로 자동 로드 |
+| `Resources/Localization/ko.json`, `en.json`, `ja.json`, `zh.json` (다국어는 [11-localization.md](11-localization.md)) | **프로젝트에 포함됨(68개 키)**. `{"entries":[{"key":..,"value":..}]}` 형식, 첫 사용 시 설정 언어(기본 ko)로 자동 로드 |
 | `Resources/Audio/sfx_tap, sfx_place, sfx_wrong, sfx_complete, sfx_unitdone, sfx_levelup, sfx_hint, sfx_button` | 효과음(`.wav`/`.ogg`). 없으면 무음 |
 
 새 문구를 추가할 때는 코드에서 `Loc.T("key", "기본 한국어")` / `Loc.Fmt("key", "기본 {0}", 값)`을 쓰고 ko/en JSON에 같은 키를 넣으세요. 키가 없으면 코드의 기본 문구가 표시됩니다. 동적 키 접두어: `diff_`, `tier_`, `theme_`, `tech_`, `tut_{n}_`.

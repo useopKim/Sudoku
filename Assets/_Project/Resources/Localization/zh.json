@@ -1,0 +1,500 @@
+{
+  "entries": [
+    {
+      "key": "diff_easy",
+      "value": "简单"
+    },
+    {
+      "key": "diff_normal",
+      "value": "普通"
+    },
+    {
+      "key": "diff_hard",
+      "value": "困难"
+    },
+    {
+      "key": "diff_expert",
+      "value": "专家"
+    },
+    {
+      "key": "tier_bronze",
+      "value": "青铜"
+    },
+    {
+      "key": "tier_silver",
+      "value": "白银"
+    },
+    {
+      "key": "tier_gold",
+      "value": "黄金"
+    },
+    {
+      "key": "tier_platinum",
+      "value": "铂金"
+    },
+    {
+      "key": "tier_diamond",
+      "value": "钻石"
+    },
+    {
+      "key": "theme_light",
+      "value": "浅色"
+    },
+    {
+      "key": "theme_dark",
+      "value": "深色"
+    },
+    {
+      "key": "theme_pastel",
+      "value": "粉彩"
+    },
+    {
+      "key": "theme_wood",
+      "value": "经典木纹"
+    },
+    {
+      "key": "theme_hanji",
+      "value": "韩纸"
+    },
+    {
+      "key": "tech_nakedsingle",
+      "value": "显性唯一数"
+    },
+    {
+      "key": "tech_hiddensingle",
+      "value": "隐性唯一数"
+    },
+    {
+      "key": "tech_nakedpair",
+      "value": "显性数对"
+    },
+    {
+      "key": "tech_pointingclaiming",
+      "value": "区块摒除"
+    },
+    {
+      "key": "tech_hiddenpair",
+      "value": "隐性数对"
+    },
+    {
+      "key": "tech_xwing",
+      "value": "X 翼"
+    },
+    {
+      "key": "tech_xywing",
+      "value": "XY 翼"
+    },
+    {
+      "key": "tech_swordfish",
+      "value": "剑鱼"
+    },
+    {
+      "key": "guest",
+      "value": "游客"
+    },
+    {
+      "key": "resume",
+      "value": "继续游戏"
+    },
+    {
+      "key": "best",
+      "value": "最佳"
+    },
+    {
+      "key": "avg",
+      "value": "平均"
+    },
+    {
+      "key": "time",
+      "value": "用时"
+    },
+    {
+      "key": "mistakes",
+      "value": "错误"
+    },
+    {
+      "key": "hints",
+      "value": "提示"
+    },
+    {
+      "key": "streak",
+      "value": "连续登录"
+    },
+    {
+      "key": "daily_title",
+      "value": "每日挑战"
+    },
+    {
+      "key": "result_clear",
+      "value": "通关!"
+    },
+    {
+      "key": "result_over",
+      "value": "游戏结束"
+    },
+    {
+      "key": "level_up",
+      "value": "升级!"
+    },
+    {
+      "key": "tier_up",
+      "value": "段位提升!"
+    },
+    {
+      "key": "new_themes",
+      "value": "解锁新主题:{0}"
+    },
+    {
+      "key": "confirm_title",
+      "value": "新游戏"
+    },
+    {
+      "key": "confirm_abandon",
+      "value": "当前进行中的游戏将会丢失。"
+    },
+    {
+      "key": "toast_ad_not_ready",
+      "value": "广告加载中,请稍后再试。"
+    },
+    {
+      "key": "toast_no_hint",
+      "value": "现在无法提供提示。"
+    },
+    {
+      "key": "toast_signin_failed",
+      "value": "登录失败。"
+    },
+    {
+      "key": "toast_notes_used",
+      "value": "自动笔记每局只能使用一次。"
+    },
+    {
+      "key": "toast_theme_trial",
+      "value": "关闭应用前可以试用。"
+    },
+    {
+      "key": "toast_reward",
+      "value": "+{0} 经验"
+    },
+    {
+      "key": "hint_naked_single",
+      "value": "高亮的格子里只能填 {0}。"
+    },
+    {
+      "key": "hint_hidden_row",
+      "value": "在这一行中,{0} 只能填在高亮的格子里。"
+    },
+    {
+      "key": "hint_hidden_col",
+      "value": "在这一列中,{0} 只能填在高亮的格子里。"
+    },
+    {
+      "key": "hint_hidden_box",
+      "value": "在这个 3×3 宫中,{0} 只能填在高亮的格子里。"
+    },
+    {
+      "key": "hint_advanced",
+      "value": "这个格子需要先排除候选数才能解出。所需技巧:{0}"
+    },
+    {
+      "key": "hint_prereq",
+      "value": "不过,需要先用{0}排除候选数。"
+    },
+    {
+      "key": "hint_generic",
+      "value": "先看看高亮的格子吧。"
+    },
+    {
+      "key": "theme_equipped",
+      "value": "使用中"
+    },
+    {
+      "key": "theme_trial_active",
+      "value": "试用中"
+    },
+    {
+      "key": "theme_locked",
+      "value": "Lv.{0} 解锁"
+    },
+    {
+      "key": "calendar_claimed",
+      "value": "已领取"
+    },
+    {
+      "key": "calendar_claim",
+      "value": "领取奖励 (+{0} 经验)"
+    },
+    {
+      "key": "tut_start",
+      "value": "开始"
+    },
+    {
+      "key": "tut_next",
+      "value": "下一步"
+    },
+    {
+      "key": "tut_1_title",
+      "value": "数独规则"
+    },
+    {
+      "key": "tut_1_body",
+      "value": "在 9×9 的格子里填入 1~9。每一行、每一列,以及粗线划分的每个 3×3 宫内,每个数字都只能出现一次。"
+    },
+    {
+      "key": "tut_2_title",
+      "value": "输入数字"
+    },
+    {
+      "key": "tut_2_body",
+      "value": "点一下空格,再按下方的数字键。填错会减少一颗心,3 颗心全部用完游戏就结束。"
+    },
+    {
+      "key": "tut_3_title",
+      "value": "笔记模式"
+    },
+    {
+      "key": "tut_3_body",
+      "value": "不确定时,打开笔记,把候选数字小小地记下来。填入正确数字后,同一行、列、宫里的笔记会自动清除。"
+    },
+    {
+      "key": "tut_4_title",
+      "value": "提示"
+    },
+    {
+      "key": "tut_4_body",
+      "value": "点“提示”会先告诉你哪个格子可以怎么解,再点一次就会填入答案。免费提示用完后,可以看广告获得。"
+    },
+    {
+      "key": "tut_5_title",
+      "value": "每日挑战"
+    },
+    {
+      "key": "tut_5_body",
+      "value": "每天都会开放一道全体玩家相同的新谜题。连续挑战可获得经验加成,日历上也会积累印章。"
+    },
+    {
+      "key": "common_close",
+      "value": "关闭"
+    },
+    {
+      "key": "common_ok",
+      "value": "确定"
+    },
+    {
+      "key": "common_cancel",
+      "value": "取消"
+    },
+    {
+      "key": "settings",
+      "value": "设置"
+    },
+    {
+      "key": "new_game",
+      "value": "新游戏"
+    },
+    {
+      "key": "to_main",
+      "value": "返回主页"
+    },
+    {
+      "key": "resume_game",
+      "value": "继续"
+    },
+    {
+      "key": "hint_reveal",
+      "value": "查看答案"
+    },
+    {
+      "key": "sign_in",
+      "value": "登录"
+    },
+    {
+      "key": "tagline",
+      "value": "每天一局,锻炼大脑"
+    },
+    {
+      "key": "daily_desc",
+      "value": "每日新谜题,连续挑战奖励"
+    },
+    {
+      "key": "done",
+      "value": "完成"
+    },
+    {
+      "key": "start_new_game",
+      "value": "开始新游戏"
+    },
+    {
+      "key": "nav_achievements",
+      "value": "成就"
+    },
+    {
+      "key": "nav_leaderboard",
+      "value": "排行榜"
+    },
+    {
+      "key": "nav_theme",
+      "value": "主题"
+    },
+    {
+      "key": "nav_calendar",
+      "value": "日历"
+    },
+    {
+      "key": "nav_stats",
+      "value": "统计"
+    },
+    {
+      "key": "unlimited",
+      "value": "不限"
+    },
+    {
+      "key": "paused",
+      "value": "已暂停"
+    },
+    {
+      "key": "auto_complete",
+      "value": "自动完成"
+    },
+    {
+      "key": "tb_undo",
+      "value": "撤销"
+    },
+    {
+      "key": "tb_erase",
+      "value": "擦除"
+    },
+    {
+      "key": "tb_note",
+      "value": "笔记"
+    },
+    {
+      "key": "tb_hint",
+      "value": "提示"
+    },
+    {
+      "key": "tb_auto_notes",
+      "value": "自动笔记"
+    },
+    {
+      "key": "tb_answer",
+      "value": "答案"
+    },
+    {
+      "key": "revive_title",
+      "value": "生命已用完"
+    },
+    {
+      "key": "revive_body",
+      "value": "观看广告即可用 1 颗心继续。\n(每局一次)"
+    },
+    {
+      "key": "revive_ad",
+      "value": "看广告复活"
+    },
+    {
+      "key": "give_up",
+      "value": "放弃"
+    },
+    {
+      "key": "exp_double",
+      "value": "领取双倍经验"
+    },
+    {
+      "key": "set_sfx",
+      "value": "音效"
+    },
+    {
+      "key": "set_haptic",
+      "value": "震动"
+    },
+    {
+      "key": "set_hl_region",
+      "value": "高亮同行/列/宫"
+    },
+    {
+      "key": "set_hl_same",
+      "value": "高亮相同数字"
+    },
+    {
+      "key": "set_auto_remove_notes",
+      "value": "填入正确数字时自动清除笔记"
+    },
+    {
+      "key": "set_mistake_limit",
+      "value": "限制 3 次错误"
+    },
+    {
+      "key": "set_number_first",
+      "value": "先选数字输入模式"
+    },
+    {
+      "key": "set_color_blind",
+      "value": "色弱模式"
+    },
+    {
+      "key": "set_two_step_hint",
+      "value": "两步提示(先指出位置,再给答案)"
+    },
+    {
+      "key": "set_privacy",
+      "value": "隐私与广告设置"
+    },
+    {
+      "key": "set_remove_ads",
+      "value": "移除广告"
+    },
+    {
+      "key": "set_tutorial",
+      "value": "重新查看教程"
+    },
+    {
+      "key": "set_language",
+      "value": "语言"
+    },
+    {
+      "key": "wd_0",
+      "value": "日"
+    },
+    {
+      "key": "wd_1",
+      "value": "一"
+    },
+    {
+      "key": "wd_2",
+      "value": "二"
+    },
+    {
+      "key": "wd_3",
+      "value": "三"
+    },
+    {
+      "key": "wd_4",
+      "value": "四"
+    },
+    {
+      "key": "wd_5",
+      "value": "五"
+    },
+    {
+      "key": "wd_6",
+      "value": "六"
+    },
+    {
+      "key": "tut_skip",
+      "value": "跳过"
+    },
+    {
+      "key": "theme_locked_label",
+      "value": "未解锁"
+    },
+    {
+      "key": "theme_ad_trial",
+      "value": "看广告试用"
+    },
+    {
+      "key": "streak_short",
+      "value": "连续{0}天"
+    }
+  ]
+}

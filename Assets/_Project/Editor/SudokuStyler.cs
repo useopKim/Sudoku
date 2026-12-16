@@ -119,6 +119,7 @@ namespace Sudoku.EditorTools
         {
             if (t == null) return;
             t.fontSize = size; t.color = color; t.fontStyle = bold ? FontStyles.Bold : FontStyles.Normal; t.characterSpacing = spacing;
+            if (t.enableAutoSizing) { t.fontSizeMax = size; t.fontSizeMin = Mathf.Round(size * 0.55f); }          // 다국어 라벨의 자동 축소 범위 유지
         }
 
         static Color A(Color c, float a) => new Color(c.r, c.g, c.b, a);

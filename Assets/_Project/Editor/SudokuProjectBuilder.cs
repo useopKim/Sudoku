@@ -65,7 +65,7 @@ namespace Sudoku.EditorTools
         }
 
         /// <summary>덮어쓰기 전에 Scenes/Backup 으로 복사본을 남긴다.</summary>
-        static void Backup(string assetPath, string tag)
+        internal static void Backup(string assetPath, string tag)
         {
             if (!System.IO.File.Exists(assetPath)) return;
             string dir = Root + "/Scenes/Backup";
@@ -100,6 +100,7 @@ namespace Sudoku.EditorTools
             var balance = BuildBalance();
             var cell = BuildCellPrefab(); var themeItem = BuildThemeItemPrefab(); var day = BuildCalendarDayPrefab(); report.Prefabs = 3;
             SudokuStyler.StylePrefabs();                                         // 둥근 모서리/메모 글자 등 겉모습
+            LanguageSetup.ApplyToPrefabs();                                       // 다국어 라벨
             report.Issues.AddRange(UiValidator.Run(new[] { cell.gameObject, themeItem.gameObject, day.gameObject }));
 
             report.Issues.AddRange(BuildMainScene(themes, cell, themeItem, day)); report.Scenes++;
@@ -234,6 +235,7 @@ namespace Sudoku.EditorTools
             Wire.Arr(ui, "panels", lobby, game); Wire.Arr(ui, "popups", popups);
 
             SudokuStyler.StyleScene(scene.GetRootGameObjects());               // 구조는 위에서 만들고, 겉모습은 스타일러가 입힌다
+            LanguageSetup.ApplyToRoots(scene.GetRootGameObjects());            // 언어 선택 줄 + 현지화 라벨
             var issues = UiValidator.Run(scene.GetRootGameObjects());
             EditorSceneManager.SaveScene(scene, MainScenePath);
             return issues;

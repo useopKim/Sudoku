@@ -33,6 +33,6 @@ namespace Sudoku.Game
         public bool twoStepHint = true;                 // 힌트: 1단계(위치·기법 안내) → 2단계(정답 입력)
         public bool colorBlind = false;
         public float textScale = 1f;
-        public string language = "ko";
+        public string language = "";                 // "" = 기기 언어 자동 감지(ko/en/ja/zh), 설정에서 선택하면 저장
     }
 }

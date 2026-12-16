@@ -254,7 +254,7 @@
     },
     {
       "key": "tut_3_body",
-      "value": "When unsure, turn on ✏ notes and jot down candidates. Placing a correct digit clears it from the notes of its row, column, and box."
+      "value": "When unsure, turn on notes and jot down candidates. Placing a correct digit clears it from the notes of its row, column, and box."
     },
     {
       "key": "tut_4_title",
@@ -262,7 +262,7 @@
     },
     {
       "key": "tut_4_body",
-      "value": "💡 Hint first shows where and how to solve a cell. Tap again to fill in the answer. When free hints run out, watch an ad for another."
+      "value": "Hint first shows where and how to solve a cell. Tap again to fill in the answer. When free hints run out, watch an ad for another."
     },
     {
       "key": "tut_5_title",
@@ -271,6 +271,230 @@
     {
       "key": "tut_5_body",
       "value": "A new puzzle opens every day, the same for everyone. Keep a streak for bonus EXP and collect stamps on the calendar."
+    },
+    {
+      "key": "common_close",
+      "value": "Close"
+    },
+    {
+      "key": "common_ok",
+      "value": "OK"
+    },
+    {
+      "key": "common_cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "settings",
+      "value": "Settings"
+    },
+    {
+      "key": "new_game",
+      "value": "New Game"
+    },
+    {
+      "key": "to_main",
+      "value": "Main Menu"
+    },
+    {
+      "key": "resume_game",
+      "value": "Resume"
+    },
+    {
+      "key": "hint_reveal",
+      "value": "Show Answer"
+    },
+    {
+      "key": "sign_in",
+      "value": "Sign in"
+    },
+    {
+      "key": "tagline",
+      "value": "One puzzle a day, a workout for your brain"
+    },
+    {
+      "key": "daily_desc",
+      "value": "A new puzzle every day, streak bonuses"
+    },
+    {
+      "key": "done",
+      "value": "Done"
+    },
+    {
+      "key": "start_new_game",
+      "value": "Start New Game"
+    },
+    {
+      "key": "nav_achievements",
+      "value": "Achievements"
+    },
+    {
+      "key": "nav_leaderboard",
+      "value": "Ranking"
+    },
+    {
+      "key": "nav_theme",
+      "value": "Themes"
+    },
+    {
+      "key": "nav_calendar",
+      "value": "Calendar"
+    },
+    {
+      "key": "nav_stats",
+      "value": "Stats"
+    },
+    {
+      "key": "unlimited",
+      "value": "Unlimited"
+    },
+    {
+      "key": "paused",
+      "value": "Paused"
+    },
+    {
+      "key": "auto_complete",
+      "value": "Auto-Complete"
+    },
+    {
+      "key": "tb_undo",
+      "value": "Undo"
+    },
+    {
+      "key": "tb_erase",
+      "value": "Erase"
+    },
+    {
+      "key": "tb_note",
+      "value": "Notes"
+    },
+    {
+      "key": "tb_hint",
+      "value": "Hint"
+    },
+    {
+      "key": "tb_auto_notes",
+      "value": "Auto Notes"
+    },
+    {
+      "key": "tb_answer",
+      "value": "Answer"
+    },
+    {
+      "key": "revive_title",
+      "value": "You're out of hearts"
+    },
+    {
+      "key": "revive_body",
+      "value": "Watch an ad to continue with 1 heart.\n(Once per game)"
+    },
+    {
+      "key": "revive_ad",
+      "value": "Watch Ad to Revive"
+    },
+    {
+      "key": "give_up",
+      "value": "Give Up"
+    },
+    {
+      "key": "exp_double",
+      "value": "Get 2x EXP"
+    },
+    {
+      "key": "set_sfx",
+      "value": "Sound Effects"
+    },
+    {
+      "key": "set_haptic",
+      "value": "Vibration"
+    },
+    {
+      "key": "set_hl_region",
+      "value": "Highlight row/column/box"
+    },
+    {
+      "key": "set_hl_same",
+      "value": "Highlight same number"
+    },
+    {
+      "key": "set_auto_remove_notes",
+      "value": "Auto-remove notes on correct entry"
+    },
+    {
+      "key": "set_mistake_limit",
+      "value": "Limit to 3 mistakes"
+    },
+    {
+      "key": "set_number_first",
+      "value": "Number-first input mode"
+    },
+    {
+      "key": "set_color_blind",
+      "value": "Color-blind mode"
+    },
+    {
+      "key": "set_two_step_hint",
+      "value": "Two-step hint (show spot, then answer)"
+    },
+    {
+      "key": "set_privacy",
+      "value": "Privacy & ad settings"
+    },
+    {
+      "key": "set_remove_ads",
+      "value": "Remove Ads"
+    },
+    {
+      "key": "set_tutorial",
+      "value": "Replay tutorial"
+    },
+    {
+      "key": "set_language",
+      "value": "Language"
+    },
+    {
+      "key": "wd_0",
+      "value": "Sun"
+    },
+    {
+      "key": "wd_1",
+      "value": "Mon"
+    },
+    {
+      "key": "wd_2",
+      "value": "Tue"
+    },
+    {
+      "key": "wd_3",
+      "value": "Wed"
+    },
+    {
+      "key": "wd_4",
+      "value": "Thu"
+    },
+    {
+      "key": "wd_5",
+      "value": "Fri"
+    },
+    {
+      "key": "wd_6",
+      "value": "Sat"
+    },
+    {
+      "key": "tut_skip",
+      "value": "Skip"
+    },
+    {
+      "key": "theme_locked_label",
+      "value": "Locked"
+    },
+    {
+      "key": "theme_ad_trial",
+      "value": "Try (Ad)"
+    },
+    {
+      "key": "streak_short",
+      "value": "{0}-day streak"
     }
   ]
 }

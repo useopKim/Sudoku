@@ -420,6 +420,7 @@ GameObject:
   - component: {fileID: 2772211866818763229}
   - component: {fileID: 5430346026085499820}
   - component: {fileID: 7304350195416267402}
+  - component: {fileID: 8217936540138434465}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -504,9 +505,9 @@ MonoBehaviour:
   m_fontSize: 32
   m_fontSizeBase: 32
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMax: 32
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -546,6 +547,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8217936540138434465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3172100351102193759}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: theme_locked_label
 --- !u!1 &5806380814827817867
 GameObject:
   m_ObjectHideFlags: 0
@@ -863,6 +877,7 @@ GameObject:
   - component: {fileID: 1512928227528102106}
   - component: {fileID: 8474715359471670277}
   - component: {fileID: 128738671774408768}
+  - component: {fileID: 2478316008916508724}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -947,9 +962,9 @@ MonoBehaviour:
   m_fontSize: 26
   m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 26
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -989,6 +1004,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &2478316008916508724
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5824324310651648504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: theme_equipped
 --- !u!1 &6563368139388324055
 GameObject:
   m_ObjectHideFlags: 0
@@ -1000,6 +1028,7 @@ GameObject:
   - component: {fileID: 2675404776603397308}
   - component: {fileID: 6778125171405327051}
   - component: {fileID: 5633446878735856291}
+  - component: {fileID: 2723057743950677992}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -1084,9 +1113,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -1126,6 +1155,19 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &2723057743950677992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6563368139388324055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: theme_ad_trial
 --- !u!1 &7810281318322234492
 GameObject:
   m_ObjectHideFlags: 0

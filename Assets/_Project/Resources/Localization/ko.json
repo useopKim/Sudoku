@@ -254,7 +254,7 @@
     },
     {
       "key": "tut_3_body",
-      "value": "확실하지 않을 땐 ✏ 메모를 켜고 후보 숫자를 작게 적어 두세요. 정답을 넣으면 같은 줄의 메모는 자동으로 지워져요."
+      "value": "확실하지 않을 땐 메모를 켜고 후보 숫자를 작게 적어 두세요. 정답을 넣으면 같은 줄의 메모는 자동으로 지워져요."
     },
     {
       "key": "tut_4_title",
@@ -262,7 +262,7 @@
     },
     {
       "key": "tut_4_body",
-      "value": "💡 힌트를 누르면 먼저 어떤 칸을 어떻게 풀 수 있는지 알려 줘요. 한 번 더 누르면 정답을 넣어 줘요. 무료 힌트를 다 쓰면 광고를 보고 받을 수 있어요."
+      "value": "힌트를 누르면 먼저 어떤 칸을 어떻게 풀 수 있는지 알려 줘요. 한 번 더 누르면 정답을 넣어 줘요. 무료 힌트를 다 쓰면 광고를 보고 받을 수 있어요."
     },
     {
       "key": "tut_5_title",
@@ -271,6 +271,230 @@
     {
       "key": "tut_5_body",
       "value": "오늘의 도전은 매일 같은 퍼즐이 열려요. 연속으로 도전하면 경험치 보너스를 받고, 달력에 스탬프가 쌓여요."
+    },
+    {
+      "key": "common_close",
+      "value": "닫기"
+    },
+    {
+      "key": "common_ok",
+      "value": "확인"
+    },
+    {
+      "key": "common_cancel",
+      "value": "취소"
+    },
+    {
+      "key": "settings",
+      "value": "설정"
+    },
+    {
+      "key": "new_game",
+      "value": "새 게임"
+    },
+    {
+      "key": "to_main",
+      "value": "메인으로"
+    },
+    {
+      "key": "resume_game",
+      "value": "계속하기"
+    },
+    {
+      "key": "hint_reveal",
+      "value": "정답 보기"
+    },
+    {
+      "key": "sign_in",
+      "value": "로그인"
+    },
+    {
+      "key": "tagline",
+      "value": "매일 한 판, 두뇌 운동"
+    },
+    {
+      "key": "daily_desc",
+      "value": "매일 새로운 퍼즐, 연속 도전 보너스"
+    },
+    {
+      "key": "done",
+      "value": "완료"
+    },
+    {
+      "key": "start_new_game",
+      "value": "새 게임 시작"
+    },
+    {
+      "key": "nav_achievements",
+      "value": "업적"
+    },
+    {
+      "key": "nav_leaderboard",
+      "value": "순위"
+    },
+    {
+      "key": "nav_theme",
+      "value": "테마"
+    },
+    {
+      "key": "nav_calendar",
+      "value": "달력"
+    },
+    {
+      "key": "nav_stats",
+      "value": "통계"
+    },
+    {
+      "key": "unlimited",
+      "value": "무제한"
+    },
+    {
+      "key": "paused",
+      "value": "일시정지"
+    },
+    {
+      "key": "auto_complete",
+      "value": "자동 완성"
+    },
+    {
+      "key": "tb_undo",
+      "value": "되돌리기"
+    },
+    {
+      "key": "tb_erase",
+      "value": "지우개"
+    },
+    {
+      "key": "tb_note",
+      "value": "메모"
+    },
+    {
+      "key": "tb_hint",
+      "value": "힌트"
+    },
+    {
+      "key": "tb_auto_notes",
+      "value": "자동 메모"
+    },
+    {
+      "key": "tb_answer",
+      "value": "정답"
+    },
+    {
+      "key": "revive_title",
+      "value": "하트를 모두 잃었어요"
+    },
+    {
+      "key": "revive_body",
+      "value": "광고를 보면 하트 1개로 이어서 풀 수 있어요.\n(한 판에 한 번)"
+    },
+    {
+      "key": "revive_ad",
+      "value": "광고 보고 부활"
+    },
+    {
+      "key": "give_up",
+      "value": "포기하기"
+    },
+    {
+      "key": "exp_double",
+      "value": "EXP 2배 받기"
+    },
+    {
+      "key": "set_sfx",
+      "value": "효과음"
+    },
+    {
+      "key": "set_haptic",
+      "value": "진동"
+    },
+    {
+      "key": "set_hl_region",
+      "value": "같은 줄/칸 강조"
+    },
+    {
+      "key": "set_hl_same",
+      "value": "같은 숫자 강조"
+    },
+    {
+      "key": "set_auto_remove_notes",
+      "value": "정답 입력 시 메모 자동 삭제"
+    },
+    {
+      "key": "set_mistake_limit",
+      "value": "실수 3회 제한"
+    },
+    {
+      "key": "set_number_first",
+      "value": "숫자 먼저 입력 모드"
+    },
+    {
+      "key": "set_color_blind",
+      "value": "색약 모드"
+    },
+    {
+      "key": "set_two_step_hint",
+      "value": "2단계 힌트 (위치 안내 후 정답)"
+    },
+    {
+      "key": "set_privacy",
+      "value": "개인정보/광고 설정"
+    },
+    {
+      "key": "set_remove_ads",
+      "value": "광고 제거"
+    },
+    {
+      "key": "set_tutorial",
+      "value": "튜토리얼 다시 보기"
+    },
+    {
+      "key": "set_language",
+      "value": "언어"
+    },
+    {
+      "key": "wd_0",
+      "value": "일"
+    },
+    {
+      "key": "wd_1",
+      "value": "월"
+    },
+    {
+      "key": "wd_2",
+      "value": "화"
+    },
+    {
+      "key": "wd_3",
+      "value": "수"
+    },
+    {
+      "key": "wd_4",
+      "value": "목"
+    },
+    {
+      "key": "wd_5",
+      "value": "금"
+    },
+    {
+      "key": "wd_6",
+      "value": "토"
+    },
+    {
+      "key": "tut_skip",
+      "value": "건너뛰기"
+    },
+    {
+      "key": "theme_locked_label",
+      "value": "잠김"
+    },
+    {
+      "key": "theme_ad_trial",
+      "value": "AD 체험"
+    },
+    {
+      "key": "streak_short",
+      "value": "연속 {0}일"
     }
   ]
 }

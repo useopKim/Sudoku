@@ -34,10 +34,11 @@ namespace Sudoku.UI
             leaderboard.onClick.AddListener(() => WithSignIn(() => _ctx.Games.ShowLeaderboard(Lb.TotalExp)));
             signIn.onClick.AddListener(() => _ctx.Games.SignIn(_ => Refresh()));
             _ctx.Games.SignInChanged += Refresh;
+            Loc.Changed += Refresh;                                  // 언어 변경 시 동적 문구(등급/이어하기/오늘의 도전) 갱신
             if (IsVisible) Refresh();
         }
 
-        void OnDestroy() { if (_ctx != null) _ctx.Games.SignInChanged -= Refresh; }
+        void OnDestroy() { Loc.Changed -= Refresh; if (_ctx != null) _ctx.Games.SignInChanged -= Refresh; }
 
         protected override void OnShown() => Refresh();
 

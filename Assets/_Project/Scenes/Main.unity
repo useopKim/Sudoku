@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 15286330}
   - component: {fileID: 15286332}
   - component: {fileID: 15286331}
+  - component: {fileID: 15286333}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -185,7 +186,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -206,9 +207,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -256,6 +257,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 15286329}
   m_CullTransparentMesh: 1
+--- !u!114 &15286333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15286329}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: settings
 --- !u!1 &26787190
 GameObject:
   m_ObjectHideFlags: 0
@@ -444,7 +458,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281643506
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -713,6 +727,7 @@ GameObject:
   - component: {fileID: 78063315}
   - component: {fileID: 78063317}
   - component: {fileID: 78063316}
+  - component: {fileID: 78063318}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -768,7 +783,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -789,9 +804,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -839,6 +854,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 78063314}
   m_CullTransparentMesh: 1
+--- !u!114 &78063318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 78063314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: resume
 --- !u!1 &81683663
 GameObject:
   m_ObjectHideFlags: 0
@@ -905,7 +933,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1206,6 +1234,7 @@ GameObject:
   - component: {fileID: 94772903}
   - component: {fileID: 94772905}
   - component: {fileID: 94772904}
+  - component: {fileID: 94772906}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -1261,7 +1290,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1282,9 +1311,9 @@ MonoBehaviour:
   m_fontSize: 38
   m_fontSizeBase: 38
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 21
+  m_fontSizeMax: 38
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -1332,6 +1361,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 94772902}
   m_CullTransparentMesh: 1
+--- !u!114 &94772906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 94772902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: give_up
 --- !u!1 &109269377
 GameObject:
   m_ObjectHideFlags: 0
@@ -1847,6 +1889,7 @@ GameObject:
   - component: {fileID: 128473290}
   - component: {fileID: 128473292}
   - component: {fileID: 128473291}
+  - component: {fileID: 128473293}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -1902,7 +1945,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1923,9 +1966,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -1973,6 +2016,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 128473289}
   m_CullTransparentMesh: 1
+--- !u!114 &128473293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128473289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_cancel
 --- !u!1 &137631821
 GameObject:
   m_ObjectHideFlags: 0
@@ -2070,6 +2126,7 @@ GameObject:
   - component: {fileID: 138321108}
   - component: {fileID: 138321110}
   - component: {fileID: 138321109}
+  - component: {fileID: 138321111}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -2125,7 +2182,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -2146,9 +2203,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -2196,6 +2253,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 138321107}
   m_CullTransparentMesh: 1
+--- !u!114 &138321111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 138321107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tb_auto_notes
 --- !u!1 &140581748
 GameObject:
   m_ObjectHideFlags: 0
@@ -2282,6 +2352,7 @@ GameObject:
   - component: {fileID: 141260824}
   - component: {fileID: 141260826}
   - component: {fileID: 141260825}
+  - component: {fileID: 141260827}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -2337,7 +2408,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -2358,9 +2429,9 @@ MonoBehaviour:
   m_fontSize: 38
   m_fontSizeBase: 38
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 21
+  m_fontSizeMax: 38
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -2408,6 +2479,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 141260823}
   m_CullTransparentMesh: 1
+--- !u!114 &141260827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 141260823}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_close
 --- !u!1 &154448238
 GameObject:
   m_ObjectHideFlags: 0
@@ -2419,6 +2503,7 @@ GameObject:
   - component: {fileID: 154448239}
   - component: {fileID: 154448241}
   - component: {fileID: 154448240}
+  - component: {fileID: 154448242}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -2495,9 +2580,9 @@ MonoBehaviour:
   m_fontSize: 42
   m_fontSizeBase: 42
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 23
+  m_fontSizeMax: 42
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -2545,6 +2630,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 154448238}
   m_CullTransparentMesh: 1
+--- !u!114 &154448242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 154448238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: auto_complete
 --- !u!1 &154963827
 GameObject:
   m_ObjectHideFlags: 0
@@ -2556,6 +2654,7 @@ GameObject:
   - component: {fileID: 154963828}
   - component: {fileID: 154963830}
   - component: {fileID: 154963829}
+  - component: {fileID: 154963831}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -2611,7 +2710,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -2632,9 +2731,9 @@ MonoBehaviour:
   m_fontSize: 34
   m_fontSizeBase: 34
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 19
+  m_fontSizeMax: 34
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -2682,6 +2781,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 154963827}
   m_CullTransparentMesh: 1
+--- !u!114 &154963831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 154963827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tut_skip
 --- !u!1 &164270761
 GameObject:
   m_ObjectHideFlags: 0
@@ -2693,6 +2805,7 @@ GameObject:
   - component: {fileID: 164270762}
   - component: {fileID: 164270764}
   - component: {fileID: 164270763}
+  - component: {fileID: 164270765}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -2769,9 +2882,9 @@ MonoBehaviour:
   m_fontSize: 70
   m_fontSizeBase: 70
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 38
+  m_fontSizeMax: 70
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -2819,6 +2932,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 164270761}
   m_CullTransparentMesh: 1
+--- !u!114 &164270765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 164270761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: paused
 --- !u!1 &172903343
 GameObject:
   m_ObjectHideFlags: 0
@@ -3341,6 +3467,7 @@ GameObject:
   - component: {fileID: 216989756}
   - component: {fileID: 216989758}
   - component: {fileID: 216989757}
+  - component: {fileID: 216989759}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -3396,7 +3523,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3417,9 +3544,9 @@ MonoBehaviour:
   m_fontSize: 38
   m_fontSizeBase: 38
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 21
+  m_fontSizeMax: 38
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -3467,6 +3594,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 216989755}
   m_CullTransparentMesh: 1
+--- !u!114 &216989759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 216989755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_close
 --- !u!1 &219960374
 GameObject:
   m_ObjectHideFlags: 0
@@ -3478,6 +3618,7 @@ GameObject:
   - component: {fileID: 219960375}
   - component: {fileID: 219960377}
   - component: {fileID: 219960376}
+  - component: {fileID: 219960378}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -3554,9 +3695,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -3604,6 +3745,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 219960374}
   m_CullTransparentMesh: 1
+--- !u!114 &219960378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 219960374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: unlimited
 --- !u!1 &222860586
 GameObject:
   m_ObjectHideFlags: 0
@@ -4035,7 +4189,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4172,7 +4326,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4893,6 +5047,7 @@ GameObject:
   - component: {fileID: 322998587}
   - component: {fileID: 322998589}
   - component: {fileID: 322998588}
+  - component: {fileID: 322998590}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -4948,7 +5103,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4969,9 +5124,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -5019,6 +5174,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 322998586}
   m_CullTransparentMesh: 1
+--- !u!114 &322998590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 322998586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_close
 --- !u!1 &328653646
 GameObject:
   m_ObjectHideFlags: 0
@@ -5139,6 +5307,143 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 328653646}
+  m_CullTransparentMesh: 1
+--- !u!1 &334958881
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 334958882}
+  - component: {fileID: 334958884}
+  - component: {fileID: 334958883}
+  m_Layer: 0
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &334958882
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 334958881}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 560889218}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &334958883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 334958881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uD55C\uAD6D\uC5B4"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_sharedMaterial: {fileID: 4490586782859213011, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 32
+  m_fontSizeBase: 32
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &334958884
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 334958881}
   m_CullTransparentMesh: 1
 --- !u!1 &340851887
 GameObject:
@@ -5351,6 +5656,7 @@ GameObject:
   - component: {fileID: 356392799}
   - component: {fileID: 356392801}
   - component: {fileID: 356392800}
+  - component: {fileID: 356392802}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -5406,7 +5712,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5427,9 +5733,9 @@ MonoBehaviour:
   m_fontSize: 26
   m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 26
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -5477,6 +5783,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 356392798}
   m_CullTransparentMesh: 1
+--- !u!114 &356392802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 356392798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: nav_leaderboard
 --- !u!1 &361221274
 GameObject:
   m_ObjectHideFlags: 0
@@ -6145,6 +6464,7 @@ GameObject:
   - component: {fileID: 417558955}
   - component: {fileID: 417558957}
   - component: {fileID: 417558956}
+  - component: {fileID: 417558958}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -6200,7 +6520,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6221,9 +6541,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -6271,6 +6591,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 417558954}
   m_CullTransparentMesh: 1
+--- !u!114 &417558958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 417558954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tb_note
 --- !u!1 &419039157
 GameObject:
   m_ObjectHideFlags: 0
@@ -6357,6 +6690,7 @@ GameObject:
   - component: {fileID: 424119319}
   - component: {fileID: 424119321}
   - component: {fileID: 424119320}
+  - component: {fileID: 424119322}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -6412,7 +6746,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6433,9 +6767,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -6483,6 +6817,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 424119318}
   m_CullTransparentMesh: 1
+--- !u!114 &424119322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424119318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_tutorial
 --- !u!1 &432250509
 GameObject:
   m_ObjectHideFlags: 0
@@ -6549,7 +6896,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6818,6 +7165,7 @@ GameObject:
   - component: {fileID: 442808278}
   - component: {fileID: 442808280}
   - component: {fileID: 442808279}
+  - component: {fileID: 442808281}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -6873,7 +7221,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6894,9 +7242,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -6944,6 +7292,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 442808277}
   m_CullTransparentMesh: 1
+--- !u!114 &442808281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 442808277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: new_game
 --- !u!1 &448779540
 GameObject:
   m_ObjectHideFlags: 0
@@ -7085,7 +7446,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7222,7 +7583,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7503,6 +7864,7 @@ GameObject:
   - component: {fileID: 469305231}
   - component: {fileID: 469305233}
   - component: {fileID: 469305232}
+  - component: {fileID: 469305234}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -7579,9 +7941,9 @@ MonoBehaviour:
   m_fontSize: 38
   m_fontSizeBase: 38
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 21
+  m_fontSizeMax: 38
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -7629,6 +7991,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 469305230}
   m_CullTransparentMesh: 1
+--- !u!114 &469305234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 469305230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_close
 --- !u!1 &478606927
 GameObject:
   m_ObjectHideFlags: 0
@@ -7765,6 +8140,7 @@ GameObject:
   - component: {fileID: 479038004}
   - component: {fileID: 479038006}
   - component: {fileID: 479038005}
+  - component: {fileID: 479038007}
   m_Layer: 0
   m_Name: Weekday_0
   m_TagString: Untagged
@@ -7820,7 +8196,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4283255013
+    rgba: 4284107250
   m_fontColor: {r: 0.9490196, g: 0.28627452, b: 0.3529412, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7841,9 +8217,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -7891,6 +8267,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 479038003}
   m_CullTransparentMesh: 1
+--- !u!114 &479038007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 479038003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: wd_0
 --- !u!1 &481442250
 GameObject:
   m_ObjectHideFlags: 0
@@ -7902,6 +8291,7 @@ GameObject:
   - component: {fileID: 481442251}
   - component: {fileID: 481442253}
   - component: {fileID: 481442252}
+  - component: {fileID: 481442254}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -7978,9 +8368,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -8028,6 +8418,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481442250}
   m_CullTransparentMesh: 1
+--- !u!114 &481442254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 481442250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: hint_reveal
 --- !u!1 &481880177
 GameObject:
   m_ObjectHideFlags: 0
@@ -8094,7 +8497,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -8297,6 +8700,7 @@ GameObject:
   - component: {fileID: 483289514}
   - component: {fileID: 483289516}
   - component: {fileID: 483289515}
+  - component: {fileID: 483289517}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -8352,7 +8756,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -8373,9 +8777,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -8423,6 +8827,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 483289513}
   m_CullTransparentMesh: 1
+--- !u!114 &483289517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483289513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: to_main
 --- !u!1 &494896964
 GameObject:
   m_ObjectHideFlags: 0
@@ -8489,7 +8906,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -8647,6 +9064,7 @@ GameObject:
   - component: {fileID: 513411065}
   - component: {fileID: 513411067}
   - component: {fileID: 513411066}
+  - component: {fileID: 513411068}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -8702,7 +9120,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -8723,9 +9141,9 @@ MonoBehaviour:
   m_fontSize: 26
   m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 26
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -8773,6 +9191,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 513411064}
   m_CullTransparentMesh: 1
+--- !u!114 &513411068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 513411064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: nav_achievements
 --- !u!1 &518696063
 GameObject:
   m_ObjectHideFlags: 0
@@ -8784,6 +9215,7 @@ GameObject:
   - component: {fileID: 518696064}
   - component: {fileID: 518696066}
   - component: {fileID: 518696065}
+  - component: {fileID: 518696067}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -8839,7 +9271,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -8860,9 +9292,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -8910,6 +9342,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 518696063}
   m_CullTransparentMesh: 1
+--- !u!114 &518696067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 518696063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_haptic
 --- !u!1 &518719941
 GameObject:
   m_ObjectHideFlags: 0
@@ -9164,6 +9609,7 @@ GameObject:
   - component: {fileID: 533623678}
   - component: {fileID: 533623680}
   - component: {fileID: 533623679}
+  - component: {fileID: 533623681}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -9219,7 +9665,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -9240,9 +9686,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -9290,6 +9736,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 533623677}
   m_CullTransparentMesh: 1
+--- !u!114 &533623681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533623677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tb_hint
 --- !u!1 &536773631
 GameObject:
   m_ObjectHideFlags: 0
@@ -9376,6 +9835,7 @@ GameObject:
   - component: {fileID: 550126562}
   - component: {fileID: 550126564}
   - component: {fileID: 550126563}
+  - component: {fileID: 550126565}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -9431,7 +9891,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -9452,9 +9912,9 @@ MonoBehaviour:
   m_fontSize: 54
   m_fontSizeBase: 54
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 30
+  m_fontSizeMax: 54
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -9502,6 +9962,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 550126561}
   m_CullTransparentMesh: 1
+--- !u!114 &550126565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 550126561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: nav_theme
 --- !u!1 &552145959
 GameObject:
   m_ObjectHideFlags: 0
@@ -9819,6 +10292,127 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 559458880}
   m_CullTransparentMesh: 1
+--- !u!1 &560889217
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 560889218}
+  - component: {fileID: 560889221}
+  - component: {fileID: 560889220}
+  - component: {fileID: 560889219}
+  m_Layer: 0
+  m_Name: Lang_ko
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &560889218
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560889217}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 334958882}
+  m_Father: {fileID: 1549395324}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 200, y: 84}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &560889219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560889217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 560889220}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &560889220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560889217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.92941177, g: 0.9411765, b: 0.972549, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 2f24f108797b3034e9d846a79cb75cc7, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &560889221
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560889217}
+  m_CullTransparentMesh: 1
 --- !u!1 &562593192
 GameObject:
   m_ObjectHideFlags: 0
@@ -10006,6 +10600,127 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 567201242}
   m_CullTransparentMesh: 1
+--- !u!1 &571302388
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 571302389}
+  - component: {fileID: 571302392}
+  - component: {fileID: 571302391}
+  - component: {fileID: 571302390}
+  m_Layer: 0
+  m_Name: Lang_zh
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &571302389
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571302388}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2140135149}
+  m_Father: {fileID: 1549395324}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 639, y: -0}
+  m_SizeDelta: {x: 200, y: 84}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &571302390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571302388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 571302391}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &571302391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571302388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.92941177, g: 0.9411765, b: 0.972549, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 2f24f108797b3034e9d846a79cb75cc7, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &571302392
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 571302388}
+  m_CullTransparentMesh: 1
 --- !u!1 &574714257
 GameObject:
   m_ObjectHideFlags: 0
@@ -10072,7 +10787,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -10260,6 +10975,7 @@ GameObject:
   - component: {fileID: 580155794}
   - component: {fileID: 580155796}
   - component: {fileID: 580155795}
+  - component: {fileID: 580155797}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -10315,7 +11031,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -10336,9 +11052,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -10386,6 +11102,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 580155793}
   m_CullTransparentMesh: 1
+--- !u!114 &580155797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 580155793}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_color_blind
 --- !u!1 &592105032
 GameObject:
   m_ObjectHideFlags: 0
@@ -10397,6 +11126,7 @@ GameObject:
   - component: {fileID: 592105033}
   - component: {fileID: 592105035}
   - component: {fileID: 592105034}
+  - component: {fileID: 592105036}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -10473,9 +11203,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -10523,6 +11253,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 592105032}
   m_CullTransparentMesh: 1
+--- !u!114 &592105036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 592105032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_ok
 --- !u!1 &592712539
 GameObject:
   m_ObjectHideFlags: 0
@@ -10926,7 +11669,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -11158,6 +11901,7 @@ GameObject:
   - component: {fileID: 658444381}
   - component: {fileID: 658444383}
   - component: {fileID: 658444382}
+  - component: {fileID: 658444384}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -11234,9 +11978,9 @@ MonoBehaviour:
   m_fontSize: 42
   m_fontSizeBase: 42
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 23
+  m_fontSizeMax: 42
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -11284,6 +12028,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 658444380}
   m_CullTransparentMesh: 1
+--- !u!114 &658444384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 658444380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_ok
 --- !u!1 &663725642
 GameObject:
   m_ObjectHideFlags: 0
@@ -11295,6 +12052,7 @@ GameObject:
   - component: {fileID: 663725643}
   - component: {fileID: 663725645}
   - component: {fileID: 663725644}
+  - component: {fileID: 663725646}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -11350,7 +12108,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -11371,9 +12129,9 @@ MonoBehaviour:
   m_fontSize: 26
   m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 26
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -11421,6 +12179,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 663725642}
   m_CullTransparentMesh: 1
+--- !u!114 &663725646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 663725642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: nav_theme
 --- !u!1 &667522687
 GameObject:
   m_ObjectHideFlags: 0
@@ -11432,6 +12203,7 @@ GameObject:
   - component: {fileID: 667522688}
   - component: {fileID: 667522690}
   - component: {fileID: 667522689}
+  - component: {fileID: 667522691}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -11487,7 +12259,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -11508,9 +12280,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -11558,6 +12330,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 667522687}
   m_CullTransparentMesh: 1
+--- !u!114 &667522691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 667522687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_hl_region
 --- !u!1 &676976723
 GameObject:
   m_ObjectHideFlags: 0
@@ -11644,6 +12429,7 @@ GameObject:
   - component: {fileID: 692106548}
   - component: {fileID: 692106550}
   - component: {fileID: 692106549}
+  - component: {fileID: 692106551}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -11699,7 +12485,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -11720,9 +12506,9 @@ MonoBehaviour:
   m_fontSize: 38
   m_fontSizeBase: 38
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 21
+  m_fontSizeMax: 38
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -11770,6 +12556,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 692106547}
   m_CullTransparentMesh: 1
+--- !u!114 &692106551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 692106547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_close
 --- !u!1 &699255127
 GameObject:
   m_ObjectHideFlags: 0
@@ -11906,6 +12705,127 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 699255127}
+  m_CullTransparentMesh: 1
+--- !u!1 &709041435
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 709041436}
+  - component: {fileID: 709041439}
+  - component: {fileID: 709041438}
+  - component: {fileID: 709041437}
+  m_Layer: 0
+  m_Name: Lang_ja
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &709041436
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709041435}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2103546575}
+  m_Father: {fileID: 1549395324}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 426, y: -0}
+  m_SizeDelta: {x: 200, y: 84}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &709041437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709041435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 709041438}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &709041438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709041435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.92941177, g: 0.9411765, b: 0.972549, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 2f24f108797b3034e9d846a79cb75cc7, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &709041439
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709041435}
   m_CullTransparentMesh: 1
 --- !u!1 &710440032
 GameObject:
@@ -12178,6 +13098,7 @@ GameObject:
   - component: {fileID: 719990620}
   - component: {fileID: 719990622}
   - component: {fileID: 719990621}
+  - component: {fileID: 719990623}
   m_Layer: 0
   m_Name: Weekday_4
   m_TagString: Untagged
@@ -12233,7 +13154,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -12254,9 +13175,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -12304,6 +13225,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 719990619}
   m_CullTransparentMesh: 1
+--- !u!114 &719990623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 719990619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: wd_4
 --- !u!1 &724700498
 GameObject:
   m_ObjectHideFlags: 0
@@ -12370,7 +13304,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -12515,6 +13449,143 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 731681473}
+  m_CullTransparentMesh: 1
+--- !u!1 &733666817
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 733666818}
+  - component: {fileID: 733666820}
+  - component: {fileID: 733666819}
+  m_Layer: 0
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &733666818
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733666817}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1651574852}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &733666819
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733666817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: English
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_sharedMaterial: {fileID: 4490586782859213011, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 32
+  m_fontSizeBase: 32
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &733666820
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733666817}
   m_CullTransparentMesh: 1
 --- !u!1 &736582234
 GameObject:
@@ -13432,7 +14503,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -13651,6 +14722,7 @@ GameObject:
   - component: {fileID: 791760077}
   - component: {fileID: 791760079}
   - component: {fileID: 791760078}
+  - component: {fileID: 791760080}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -13706,7 +14778,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -13727,9 +14799,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -13777,6 +14849,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 791760076}
   m_CullTransparentMesh: 1
+--- !u!114 &791760080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 791760076}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tb_undo
 --- !u!1 &803900046
 GameObject:
   m_ObjectHideFlags: 0
@@ -14025,12 +15110,14 @@ RectTransform:
   - {fileID: 947268439}
   - {fileID: 457031154}
   - {fileID: 1597293814}
+  - {fileID: 914410916}
+  - {fileID: 1549395324}
   m_Father: {fileID: 1856779994}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 940, y: 1400}
+  m_SizeDelta: {x: 940, y: 1570}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &812651425
 MonoBehaviour:
@@ -14081,6 +15168,7 @@ GameObject:
   - component: {fileID: 817364611}
   - component: {fileID: 817364613}
   - component: {fileID: 817364612}
+  - component: {fileID: 817364614}
   m_Layer: 0
   m_Name: Subtitle
   m_TagString: Untagged
@@ -14136,7 +15224,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -14157,9 +15245,9 @@ MonoBehaviour:
   m_fontSize: 32
   m_fontSizeBase: 32
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMax: 32
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -14207,6 +15295,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 817364610}
   m_CullTransparentMesh: 1
+--- !u!114 &817364614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 817364610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tagline
 --- !u!1 &819977505
 GameObject:
   m_ObjectHideFlags: 0
@@ -14756,6 +15857,7 @@ GameObject:
   - component: {fileID: 858055116}
   - component: {fileID: 858055118}
   - component: {fileID: 858055117}
+  - component: {fileID: 858055119}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -14811,7 +15913,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -14832,9 +15934,9 @@ MonoBehaviour:
   m_fontSize: 54
   m_fontSizeBase: 54
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 30
+  m_fontSizeMax: 54
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -14882,6 +15984,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 858055115}
   m_CullTransparentMesh: 1
+--- !u!114 &858055119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 858055115}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: settings
 --- !u!1 &858378675
 GameObject:
   m_ObjectHideFlags: 0
@@ -15213,7 +16328,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -15597,7 +16712,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -15754,6 +16869,7 @@ GameObject:
   - component: {fileID: 894269946}
   - component: {fileID: 894269948}
   - component: {fileID: 894269947}
+  - component: {fileID: 894269949}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -15809,7 +16925,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -15830,9 +16946,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -15880,6 +16996,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 894269945}
   m_CullTransparentMesh: 1
+--- !u!114 &894269949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 894269945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_sfx
 --- !u!1 &901715826
 GameObject:
   m_ObjectHideFlags: 0
@@ -15954,7 +17083,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -16158,7 +17287,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -16228,6 +17357,157 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 911063386}
+  m_CullTransparentMesh: 1
+--- !u!1 &914410915
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 914410916}
+  - component: {fileID: 914410919}
+  - component: {fileID: 914410918}
+  - component: {fileID: 914410917}
+  m_Layer: 0
+  m_Name: LanguageLabel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &914410916
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 914410915}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 812651424}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 50, y: -1040}
+  m_SizeDelta: {x: 400, y: 60}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &914410917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 914410915}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_language
+--- !u!114 &914410918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 914410915}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uC5B8\uC5B4"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_sharedMaterial: {fileID: 4490586782859213011, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &914410919
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 914410915}
   m_CullTransparentMesh: 1
 --- !u!1 &917705389
 GameObject:
@@ -16436,6 +17716,7 @@ GameObject:
   - component: {fileID: 923329856}
   - component: {fileID: 923329858}
   - component: {fileID: 923329857}
+  - component: {fileID: 923329859}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -16491,7 +17772,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -16512,9 +17793,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -16562,6 +17843,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 923329855}
   m_CullTransparentMesh: 1
+--- !u!114 &923329859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 923329855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_privacy
 --- !u!1 &926491960
 GameObject:
   m_ObjectHideFlags: 0
@@ -17003,7 +18297,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 40, y: -28}
-  m_SizeDelta: {x: 620, y: 70}
+  m_SizeDelta: {x: 430, y: 70}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &950135056
 MonoBehaviour:
@@ -17055,9 +18349,9 @@ MonoBehaviour:
   m_fontSize: 46
   m_fontSizeBase: 46
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 25
+  m_fontSizeMax: 46
   m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -17530,6 +18824,7 @@ GameObject:
   - component: {fileID: 977201855}
   - component: {fileID: 977201857}
   - component: {fileID: 977201856}
+  - component: {fileID: 977201858}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -17606,9 +18901,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -17656,6 +18951,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 977201854}
   m_CullTransparentMesh: 1
+--- !u!114 &977201858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977201854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: sign_in
 --- !u!1 &980891151
 GameObject:
   m_ObjectHideFlags: 0
@@ -17822,6 +19130,7 @@ GameObject:
   - component: {fileID: 993633079}
   - component: {fileID: 993633081}
   - component: {fileID: 993633080}
+  - component: {fileID: 993633082}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -17877,7 +19186,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -17898,9 +19207,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -17948,6 +19257,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 993633078}
   m_CullTransparentMesh: 1
+--- !u!114 &993633082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 993633078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_auto_remove_notes
 --- !u!1 &998593449
 GameObject:
   m_ObjectHideFlags: 0
@@ -18014,7 +19336,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -18171,6 +19493,7 @@ GameObject:
   - component: {fileID: 1009291992}
   - component: {fileID: 1009291994}
   - component: {fileID: 1009291993}
+  - component: {fileID: 1009291995}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -18226,7 +19549,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -18247,9 +19570,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -18297,6 +19620,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1009291991}
   m_CullTransparentMesh: 1
+--- !u!114 &1009291995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1009291991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: settings
 --- !u!1 &1022123935
 GameObject:
   m_ObjectHideFlags: 0
@@ -18601,6 +19937,7 @@ GameObject:
   - component: {fileID: 1034566172}
   - component: {fileID: 1034566174}
   - component: {fileID: 1034566173}
+  - component: {fileID: 1034566175}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -18677,9 +20014,9 @@ MonoBehaviour:
   m_fontSize: 44
   m_fontSizeBase: 44
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 24
+  m_fontSizeMax: 44
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -18727,6 +20064,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1034566171}
   m_CullTransparentMesh: 1
+--- !u!114 &1034566175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1034566171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: resume_game
 --- !u!1 &1037035338
 GameObject:
   m_ObjectHideFlags: 0
@@ -19314,7 +20664,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -19335,9 +20685,9 @@ MonoBehaviour:
   m_fontSize: 32
   m_fontSizeBase: 32
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMax: 32
   m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -19670,6 +21020,7 @@ GameObject:
   - component: {fileID: 1060046790}
   - component: {fileID: 1060046792}
   - component: {fileID: 1060046791}
+  - component: {fileID: 1060046793}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -19725,7 +21076,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -19746,9 +21097,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -19796,6 +21147,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1060046789}
   m_CullTransparentMesh: 1
+--- !u!114 &1060046793
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1060046789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_number_first
 --- !u!1 &1062015391
 GameObject:
   m_ObjectHideFlags: 0
@@ -19987,7 +21351,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -20534,7 +21898,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -21571,6 +22935,7 @@ GameObject:
   - component: {fileID: 1212559344}
   - component: {fileID: 1212559346}
   - component: {fileID: 1212559345}
+  - component: {fileID: 1212559347}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -21626,7 +22991,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -21647,9 +23012,9 @@ MonoBehaviour:
   m_fontSize: 26
   m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 26
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -21697,6 +23062,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1212559343}
   m_CullTransparentMesh: 1
+--- !u!114 &1212559347
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212559343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: nav_calendar
 --- !u!1 &1216006189
 GameObject:
   m_ObjectHideFlags: 0
@@ -21783,6 +23161,7 @@ GameObject:
   - component: {fileID: 1226519892}
   - component: {fileID: 1226519894}
   - component: {fileID: 1226519893}
+  - component: {fileID: 1226519895}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -21838,7 +23217,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -21859,9 +23238,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -21909,6 +23288,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1226519891}
   m_CullTransparentMesh: 1
+--- !u!114 &1226519895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1226519891}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_hl_same
 --- !u!1 &1232678200
 GameObject:
   m_ObjectHideFlags: 0
@@ -21920,6 +23312,7 @@ GameObject:
   - component: {fileID: 1232678201}
   - component: {fileID: 1232678203}
   - component: {fileID: 1232678202}
+  - component: {fileID: 1232678204}
   m_Layer: 0
   m_Name: Weekday_6
   m_TagString: Untagged
@@ -21975,7 +23368,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -21996,9 +23389,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -22046,6 +23439,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1232678200}
   m_CullTransparentMesh: 1
+--- !u!114 &1232678204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1232678200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: wd_6
 --- !u!1 &1233703667
 GameObject:
   m_ObjectHideFlags: 0
@@ -22132,6 +23538,7 @@ GameObject:
   - component: {fileID: 1233739109}
   - component: {fileID: 1233739111}
   - component: {fileID: 1233739110}
+  - component: {fileID: 1233739112}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -22187,7 +23594,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -22208,9 +23615,9 @@ MonoBehaviour:
   m_fontSize: 54
   m_fontSizeBase: 54
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 30
+  m_fontSizeMax: 54
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -22258,6 +23665,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1233739108}
   m_CullTransparentMesh: 1
+--- !u!114 &1233739112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233739108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: new_game
 --- !u!1 &1235771592
 GameObject:
   m_ObjectHideFlags: 0
@@ -22324,7 +23744,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -22461,7 +23881,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -23091,7 +24511,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -23424,7 +24844,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -23757,7 +25177,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -23894,7 +25314,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -24900,6 +26320,7 @@ GameObject:
   - component: {fileID: 1368287553}
   - component: {fileID: 1368287555}
   - component: {fileID: 1368287554}
+  - component: {fileID: 1368287556}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -24976,9 +26397,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -25026,6 +26447,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1368287552}
   m_CullTransparentMesh: 1
+--- !u!114 &1368287556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1368287552}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: new_game
 --- !u!1 &1374361997
 GameObject:
   m_ObjectHideFlags: 0
@@ -25092,7 +26526,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -25331,6 +26765,7 @@ GameObject:
   - component: {fileID: 1380040158}
   - component: {fileID: 1380040160}
   - component: {fileID: 1380040159}
+  - component: {fileID: 1380040161}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -25407,9 +26842,9 @@ MonoBehaviour:
   m_fontSize: 42
   m_fontSizeBase: 42
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 23
+  m_fontSizeMax: 42
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -25457,6 +26892,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1380040157}
   m_CullTransparentMesh: 1
+--- !u!114 &1380040161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1380040157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: revive_ad
 --- !u!1 &1382582126
 GameObject:
   m_ObjectHideFlags: 0
@@ -25644,7 +27092,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -25665,9 +27113,9 @@ MonoBehaviour:
   m_fontSize: 44
   m_fontSizeBase: 44
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 24
+  m_fontSizeMax: 44
   m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -25781,7 +27229,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -26135,6 +27583,7 @@ GameObject:
   - component: {fileID: 1439300153}
   - component: {fileID: 1439300155}
   - component: {fileID: 1439300154}
+  - component: {fileID: 1439300156}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -26190,7 +27639,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -26211,9 +27660,9 @@ MonoBehaviour:
   m_fontSize: 26
   m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 26
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -26261,6 +27710,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1439300152}
   m_CullTransparentMesh: 1
+--- !u!114 &1439300156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1439300152}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: nav_stats
 --- !u!1 &1458192945
 GameObject:
   m_ObjectHideFlags: 0
@@ -26826,6 +28288,7 @@ GameObject:
   - component: {fileID: 1493414238}
   - component: {fileID: 1493414240}
   - component: {fileID: 1493414239}
+  - component: {fileID: 1493414241}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -26881,7 +28344,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -26902,9 +28365,9 @@ MonoBehaviour:
   m_fontSize: 54
   m_fontSizeBase: 54
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 30
+  m_fontSizeMax: 54
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -26952,6 +28415,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1493414237}
   m_CullTransparentMesh: 1
+--- !u!114 &1493414241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1493414237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: nav_stats
 --- !u!1 &1503723750
 GameObject:
   m_ObjectHideFlags: 0
@@ -27245,7 +28721,7 @@ RectTransform:
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: -40, y: -28}
-  m_SizeDelta: {x: 200, y: 70}
+  m_SizeDelta: {x: 380, y: 70}
   m_Pivot: {x: 1, y: 1}
 --- !u!114 &1507974639
 MonoBehaviour:
@@ -27297,9 +28773,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 4
   m_VerticalAlignment: 512
@@ -28041,6 +29517,45 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1548691012}
   m_CullTransparentMesh: 1
+--- !u!1 &1549395323
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1549395324}
+  m_Layer: 0
+  m_Name: LanguageRow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1549395324
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1549395323}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 560889218}
+  - {fileID: 1651574852}
+  - {fileID: 709041436}
+  - {fileID: 571302389}
+  m_Father: {fileID: 812651424}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: -1105}
+  m_SizeDelta: {x: 840, y: 84}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!1 &1556146569
 GameObject:
   m_ObjectHideFlags: 0
@@ -28634,6 +30149,7 @@ GameObject:
   - component: {fileID: 1614943498}
   - component: {fileID: 1614943500}
   - component: {fileID: 1614943499}
+  - component: {fileID: 1614943501}
   m_Layer: 0
   m_Name: Weekday_2
   m_TagString: Untagged
@@ -28689,7 +30205,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -28710,9 +30226,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -28760,6 +30276,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1614943497}
   m_CullTransparentMesh: 1
+--- !u!114 &1614943501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1614943497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: wd_2
 --- !u!1 &1616049366
 GameObject:
   m_ObjectHideFlags: 0
@@ -28771,6 +30300,7 @@ GameObject:
   - component: {fileID: 1616049367}
   - component: {fileID: 1616049369}
   - component: {fileID: 1616049368}
+  - component: {fileID: 1616049370}
   m_Layer: 0
   m_Name: Weekday_3
   m_TagString: Untagged
@@ -28826,7 +30356,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -28847,9 +30377,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -28897,6 +30427,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1616049366}
   m_CullTransparentMesh: 1
+--- !u!114 &1616049370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1616049366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: wd_3
 --- !u!1 &1618917397
 GameObject:
   m_ObjectHideFlags: 0
@@ -28983,6 +30526,7 @@ GameObject:
   - component: {fileID: 1623744780}
   - component: {fileID: 1623744782}
   - component: {fileID: 1623744781}
+  - component: {fileID: 1623744783}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -29038,7 +30582,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -29059,9 +30603,9 @@ MonoBehaviour:
   m_fontSize: 26
   m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 26
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -29109,6 +30653,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1623744779}
   m_CullTransparentMesh: 1
+--- !u!114 &1623744783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623744779}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: common_close
 --- !u!1 &1646407532
 GameObject:
   m_ObjectHideFlags: 0
@@ -29229,6 +30786,127 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1646407532}
+  m_CullTransparentMesh: 1
+--- !u!1 &1651574851
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1651574852}
+  - component: {fileID: 1651574855}
+  - component: {fileID: 1651574854}
+  - component: {fileID: 1651574853}
+  m_Layer: 0
+  m_Name: Lang_en
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1651574852
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651574851}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 733666818}
+  m_Father: {fileID: 1549395324}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 213, y: -0}
+  m_SizeDelta: {x: 200, y: 84}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &1651574853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651574851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1651574854}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1651574854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651574851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.92941177, g: 0.9411765, b: 0.972549, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 2f24f108797b3034e9d846a79cb75cc7, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1651574855
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1651574851}
   m_CullTransparentMesh: 1
 --- !u!1 &1656997442
 GameObject:
@@ -29653,6 +31331,7 @@ GameObject:
   - component: {fileID: 1680556287}
   - component: {fileID: 1680556289}
   - component: {fileID: 1680556288}
+  - component: {fileID: 1680556290}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -29708,7 +31387,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -29729,9 +31408,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -29779,6 +31458,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1680556286}
   m_CullTransparentMesh: 1
+--- !u!114 &1680556290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1680556286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_two_step_hint
 --- !u!1 &1680613018
 GameObject:
   m_ObjectHideFlags: 0
@@ -29927,6 +31619,7 @@ GameObject:
   - component: {fileID: 1680961203}
   - component: {fileID: 1680961205}
   - component: {fileID: 1680961204}
+  - component: {fileID: 1680961206}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -29982,7 +31675,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -30003,9 +31696,9 @@ MonoBehaviour:
   m_fontSize: 40
   m_fontSizeBase: 40
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 40
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -30053,6 +31746,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1680961202}
   m_CullTransparentMesh: 1
+--- !u!114 &1680961206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1680961202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: to_main
 --- !u!1 &1681663882
 GameObject:
   m_ObjectHideFlags: 0
@@ -30119,7 +31825,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -30276,6 +31982,7 @@ GameObject:
   - component: {fileID: 1688870628}
   - component: {fileID: 1688870630}
   - component: {fileID: 1688870629}
+  - component: {fileID: 1688870631}
   m_Layer: 0
   m_Name: Desc
   m_TagString: Untagged
@@ -30331,7 +32038,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294960860
+    rgba: 4294956745
   m_fontColor: {r: 0.7882353, g: 0.8392157, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -30352,9 +32059,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -30402,6 +32109,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1688870627}
   m_CullTransparentMesh: 1
+--- !u!114 &1688870631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1688870627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: daily_desc
 --- !u!1 &1689884404
 GameObject:
   m_ObjectHideFlags: 0
@@ -30413,6 +32133,7 @@ GameObject:
   - component: {fileID: 1689884405}
   - component: {fileID: 1689884407}
   - component: {fileID: 1689884406}
+  - component: {fileID: 1689884408}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -30489,9 +32210,9 @@ MonoBehaviour:
   m_fontSize: 56
   m_fontSizeBase: 56
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 31
+  m_fontSizeMax: 56
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -30539,6 +32260,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1689884404}
   m_CullTransparentMesh: 1
+--- !u!114 &1689884408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1689884404}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: start_new_game
 --- !u!1 &1695205455
 GameObject:
   m_ObjectHideFlags: 0
@@ -30700,6 +32434,7 @@ GameObject:
   - component: {fileID: 1703399480}
   - component: {fileID: 1703399482}
   - component: {fileID: 1703399481}
+  - component: {fileID: 1703399483}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -30755,7 +32490,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -30776,9 +32511,9 @@ MonoBehaviour:
   m_fontSize: 54
   m_fontSizeBase: 54
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 30
+  m_fontSizeMax: 54
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -30826,6 +32561,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1703399479}
   m_CullTransparentMesh: 1
+--- !u!114 &1703399483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703399479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: revive_title
 --- !u!1 &1723779711
 GameObject:
   m_ObjectHideFlags: 0
@@ -30837,6 +32585,7 @@ GameObject:
   - component: {fileID: 1723779712}
   - component: {fileID: 1723779714}
   - component: {fileID: 1723779713}
+  - component: {fileID: 1723779715}
   m_Layer: 0
   m_Name: Body
   m_TagString: Untagged
@@ -30892,7 +32641,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -30913,9 +32662,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -30963,6 +32712,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1723779711}
   m_CullTransparentMesh: 1
+--- !u!114 &1723779715
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723779711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: revive_body
 --- !u!1 &1734271646
 GameObject:
   m_ObjectHideFlags: 0
@@ -31152,7 +32914,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -31234,6 +32996,7 @@ GameObject:
   - component: {fileID: 1743184228}
   - component: {fileID: 1743184230}
   - component: {fileID: 1743184229}
+  - component: {fileID: 1743184231}
   m_Layer: 0
   m_Name: Weekday_1
   m_TagString: Untagged
@@ -31289,7 +33052,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -31310,9 +33073,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -31360,6 +33123,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1743184227}
   m_CullTransparentMesh: 1
+--- !u!114 &1743184231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1743184227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: wd_1
 --- !u!1 &1743668172
 GameObject:
   m_ObjectHideFlags: 0
@@ -31426,7 +33202,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294967295
   m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 1
   m_colorMode: 3
@@ -31684,7 +33460,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -31962,6 +33738,7 @@ GameObject:
   - component: {fileID: 1760076938}
   - component: {fileID: 1760076940}
   - component: {fileID: 1760076939}
+  - component: {fileID: 1760076941}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -32038,9 +33815,9 @@ MonoBehaviour:
   m_fontSize: 42
   m_fontSizeBase: 42
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 23
+  m_fontSizeMax: 42
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -32088,6 +33865,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1760076937}
   m_CullTransparentMesh: 1
+--- !u!114 &1760076941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1760076937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: exp_double
 --- !u!1 &1769227588
 GameObject:
   m_ObjectHideFlags: 0
@@ -32402,7 +34192,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -32484,6 +34274,7 @@ GameObject:
   - component: {fileID: 1809878690}
   - component: {fileID: 1809878692}
   - component: {fileID: 1809878691}
+  - component: {fileID: 1809878693}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -32560,9 +34351,9 @@ MonoBehaviour:
   m_fontSize: 34
   m_fontSizeBase: 34
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 19
+  m_fontSizeMax: 34
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -32610,6 +34401,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1809878689}
   m_CullTransparentMesh: 1
+--- !u!114 &1809878693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1809878689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_remove_ads
 --- !u!1 &1814705912
 GameObject:
   m_ObjectHideFlags: 0
@@ -33147,7 +34951,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -33421,7 +35225,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -33503,6 +35307,7 @@ GameObject:
   - component: {fileID: 1838413310}
   - component: {fileID: 1838413312}
   - component: {fileID: 1838413311}
+  - component: {fileID: 1838413313}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -33579,9 +35384,9 @@ MonoBehaviour:
   m_fontSize: 24
   m_fontSizeBase: 24
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 13
+  m_fontSizeMax: 24
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -33629,6 +35434,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1838413309}
   m_CullTransparentMesh: 1
+--- !u!114 &1838413313
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838413309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tb_answer
 --- !u!1 &1839917812
 GameObject:
   m_ObjectHideFlags: 0
@@ -33866,6 +35684,13 @@ MonoBehaviour:
   removeAds: {fileID: 311094342}
   close: {fileID: 1597293815}
   tutorial: {fileID: 947268440}
+  languageButtons:
+  - {fileID: 560889219}
+  - {fileID: 1651574853}
+  - {fileID: 709041437}
+  - {fileID: 571302390}
+  languageSelected: {r: 0.298, g: 0.435, b: 1, a: 1}
+  languageNormal: {r: 0.929, g: 0.941, b: 0.973, a: 1}
 --- !u!1 &1864492499
 GameObject:
   m_ObjectHideFlags: 0
@@ -34347,6 +36172,7 @@ GameObject:
   - component: {fileID: 1910892440}
   - component: {fileID: 1910892442}
   - component: {fileID: 1910892441}
+  - component: {fileID: 1910892443}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -34402,7 +36228,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -34423,9 +36249,9 @@ MonoBehaviour:
   m_fontSize: 54
   m_fontSizeBase: 54
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 30
+  m_fontSizeMax: 54
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -34473,6 +36299,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1910892439}
   m_CullTransparentMesh: 1
+--- !u!114 &1910892443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1910892439}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: paused
 --- !u!1 &1911864395
 GameObject:
   m_ObjectHideFlags: 0
@@ -34559,6 +36398,7 @@ GameObject:
   - component: {fileID: 1929308474}
   - component: {fileID: 1929308476}
   - component: {fileID: 1929308475}
+  - component: {fileID: 1929308477}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -34614,7 +36454,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -34635,9 +36475,9 @@ MonoBehaviour:
   m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 20
+  m_fontSizeMax: 36
   m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
@@ -34685,6 +36525,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1929308473}
   m_CullTransparentMesh: 1
+--- !u!114 &1929308477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1929308473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: set_mistake_limit
 --- !u!1 &1932672047
 GameObject:
   m_ObjectHideFlags: 0
@@ -34774,6 +36627,7 @@ GameObject:
   - component: {fileID: 1933476778}
   - component: {fileID: 1933476780}
   - component: {fileID: 1933476779}
+  - component: {fileID: 1933476781}
   m_Layer: 0
   m_Name: Weekday_5
   m_TagString: Untagged
@@ -34829,7 +36683,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -34850,9 +36704,9 @@ MonoBehaviour:
   m_fontSize: 30
   m_fontSizeBase: 30
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 30
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -34900,6 +36754,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1933476777}
   m_CullTransparentMesh: 1
+--- !u!114 &1933476781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1933476777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: wd_5
 --- !u!1 &1952888519
 GameObject:
   m_ObjectHideFlags: 0
@@ -36329,7 +38196,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -36466,7 +38333,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -36791,7 +38658,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4286935915
+    rgba: 4286935142
   m_fontColor: {r: 0.4, g: 0.4392157, b: 0.52156866, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -36941,6 +38808,7 @@ GameObject:
   - component: {fileID: 2088169726}
   - component: {fileID: 2088169728}
   - component: {fileID: 2088169727}
+  - component: {fileID: 2088169729}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -36996,7 +38864,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -37017,9 +38885,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -37067,6 +38935,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2088169725}
   m_CullTransparentMesh: 1
+--- !u!114 &2088169729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2088169725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: tb_erase
 --- !u!1 &2090165518
 GameObject:
   m_ObjectHideFlags: 0
@@ -37133,7 +39014,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -37215,6 +39096,7 @@ GameObject:
   - component: {fileID: 2098435650}
   - component: {fileID: 2098435652}
   - component: {fileID: 2098435651}
+  - component: {fileID: 2098435653}
   m_Layer: 0
   m_Name: Label
   m_TagString: Untagged
@@ -37291,9 +39173,9 @@ MonoBehaviour:
   m_fontSize: 28
   m_fontSizeBase: 28
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 15
+  m_fontSizeMax: 28
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -37340,6 +39222,156 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2098435649}
+  m_CullTransparentMesh: 1
+--- !u!114 &2098435653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098435649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33d6518e85adfb74daab0a36c37be1d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Sudoku.UI::Sudoku.UI.LocalizedText
+  key: done
+--- !u!1 &2103546574
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2103546575}
+  - component: {fileID: 2103546577}
+  - component: {fileID: 2103546576}
+  m_Layer: 0
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2103546575
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2103546574}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 709041436}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2103546576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2103546574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\u65E5\u672C\u8A9E"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_sharedMaterial: {fileID: 4490586782859213011, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 32
+  m_fontSizeBase: 32
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2103546577
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2103546574}
   m_CullTransparentMesh: 1
 --- !u!1 &2107723852
 GameObject:
@@ -37730,7 +39762,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281345055
+    rgba: 4294930252
   m_fontColor: {r: 0.29803923, g: 0.43529412, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -37751,9 +39783,9 @@ MonoBehaviour:
   m_fontSize: 34
   m_fontSizeBase: 34
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 19
+  m_fontSizeMax: 34
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -38075,6 +40107,143 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2127854597}
   m_CullTransparentMesh: 1
+--- !u!1 &2140135148
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2140135149}
+  - component: {fileID: 2140135151}
+  - component: {fileID: 2140135150}
+  m_Layer: 0
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2140135149
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140135148}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 571302389}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2140135150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140135148}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\u4E2D\u6587"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_sharedMaterial: {fileID: 4490586782859213011, guid: c61ef9ef7755f4e49baa90cdf772976f, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 32
+  m_fontSizeBase: 32
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656bu
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2140135151
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140135148}
+  m_CullTransparentMesh: 1
 --- !u!1 &2144937963
 GameObject:
   m_ObjectHideFlags: 0
@@ -38217,7 +40386,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4292898619
+    rgba: 4281013778
   m_fontColor: {r: 0.07058824, g: 0.08627451, b: 0.16862746, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3

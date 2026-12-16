@@ -1,0 +1,500 @@
+{
+  "entries": [
+    {
+      "key": "diff_easy",
+      "value": "初級"
+    },
+    {
+      "key": "diff_normal",
+      "value": "中級"
+    },
+    {
+      "key": "diff_hard",
+      "value": "上級"
+    },
+    {
+      "key": "diff_expert",
+      "value": "エキスパート"
+    },
+    {
+      "key": "tier_bronze",
+      "value": "ブロンズ"
+    },
+    {
+      "key": "tier_silver",
+      "value": "シルバー"
+    },
+    {
+      "key": "tier_gold",
+      "value": "ゴールド"
+    },
+    {
+      "key": "tier_platinum",
+      "value": "プラチナ"
+    },
+    {
+      "key": "tier_diamond",
+      "value": "ダイヤモンド"
+    },
+    {
+      "key": "theme_light",
+      "value": "ライト"
+    },
+    {
+      "key": "theme_dark",
+      "value": "ダーク"
+    },
+    {
+      "key": "theme_pastel",
+      "value": "パステル"
+    },
+    {
+      "key": "theme_wood",
+      "value": "クラシックウッド"
+    },
+    {
+      "key": "theme_hanji",
+      "value": "韓紙"
+    },
+    {
+      "key": "tech_nakedsingle",
+      "value": "ネイキッドシングル"
+    },
+    {
+      "key": "tech_hiddensingle",
+      "value": "ヒドゥンシングル"
+    },
+    {
+      "key": "tech_nakedpair",
+      "value": "ネイキッドペア"
+    },
+    {
+      "key": "tech_pointingclaiming",
+      "value": "ポインティング/クレイミング"
+    },
+    {
+      "key": "tech_hiddenpair",
+      "value": "ヒドゥンペア"
+    },
+    {
+      "key": "tech_xwing",
+      "value": "X-ウィング"
+    },
+    {
+      "key": "tech_xywing",
+      "value": "XY-ウィング"
+    },
+    {
+      "key": "tech_swordfish",
+      "value": "ソードフィッシュ"
+    },
+    {
+      "key": "guest",
+      "value": "ゲスト"
+    },
+    {
+      "key": "resume",
+      "value": "続きから"
+    },
+    {
+      "key": "best",
+      "value": "ベスト"
+    },
+    {
+      "key": "avg",
+      "value": "平均"
+    },
+    {
+      "key": "time",
+      "value": "時間"
+    },
+    {
+      "key": "mistakes",
+      "value": "ミス"
+    },
+    {
+      "key": "hints",
+      "value": "ヒント"
+    },
+    {
+      "key": "streak",
+      "value": "連続日数"
+    },
+    {
+      "key": "daily_title",
+      "value": "今日のチャレンジ"
+    },
+    {
+      "key": "result_clear",
+      "value": "クリア!"
+    },
+    {
+      "key": "result_over",
+      "value": "ゲームオーバー"
+    },
+    {
+      "key": "level_up",
+      "value": "レベルアップ!"
+    },
+    {
+      "key": "tier_up",
+      "value": "ランクアップ!"
+    },
+    {
+      "key": "new_themes",
+      "value": "新テーマ解放: {0}"
+    },
+    {
+      "key": "confirm_title",
+      "value": "新しいゲーム"
+    },
+    {
+      "key": "confirm_abandon",
+      "value": "進行中のゲームは失われます。"
+    },
+    {
+      "key": "toast_ad_not_ready",
+      "value": "広告を読み込み中です。しばらくしてからもう一度お試しください。"
+    },
+    {
+      "key": "toast_no_hint",
+      "value": "今はヒントを出せません。"
+    },
+    {
+      "key": "toast_signin_failed",
+      "value": "ログインできませんでした。"
+    },
+    {
+      "key": "toast_notes_used",
+      "value": "自動メモは1ゲームに1回だけ使えます。"
+    },
+    {
+      "key": "toast_theme_trial",
+      "value": "アプリを閉じるまでお試しできます。"
+    },
+    {
+      "key": "toast_reward",
+      "value": "+{0} EXP"
+    },
+    {
+      "key": "hint_naked_single",
+      "value": "強調されたマスに入る数字は{0}だけです。"
+    },
+    {
+      "key": "hint_hidden_row",
+      "value": "この行で{0}が入るのは強調されたマスだけです。"
+    },
+    {
+      "key": "hint_hidden_col",
+      "value": "この列で{0}が入るのは強調されたマスだけです。"
+    },
+    {
+      "key": "hint_hidden_box",
+      "value": "この3×3ブロックで{0}が入るのは強調されたマスだけです。"
+    },
+    {
+      "key": "hint_advanced",
+      "value": "候補を絞り込む必要があるマスです。必要なテクニック: {0}"
+    },
+    {
+      "key": "hint_prereq",
+      "value": "ただし、まず{0}で候補を絞り込む必要があります。"
+    },
+    {
+      "key": "hint_generic",
+      "value": "まず強調されたマスを見てみましょう。"
+    },
+    {
+      "key": "theme_equipped",
+      "value": "使用中"
+    },
+    {
+      "key": "theme_trial_active",
+      "value": "お試し中"
+    },
+    {
+      "key": "theme_locked",
+      "value": "Lv.{0}で解放"
+    },
+    {
+      "key": "calendar_claimed",
+      "value": "受け取り済み"
+    },
+    {
+      "key": "calendar_claim",
+      "value": "報酬を受け取る (+{0} EXP)"
+    },
+    {
+      "key": "tut_start",
+      "value": "始める"
+    },
+    {
+      "key": "tut_next",
+      "value": "次へ"
+    },
+    {
+      "key": "tut_1_title",
+      "value": "数独のルール"
+    },
+    {
+      "key": "tut_1_body",
+      "value": "9×9のマスに1〜9を入れます。各行・各列・太線で区切られた3×3ブロックに、同じ数字が1つずつだけ入ります。"
+    },
+    {
+      "key": "tut_2_title",
+      "value": "数字の入力"
+    },
+    {
+      "key": "tut_2_body",
+      "value": "空のマスをタップして、下の数字キーを押します。間違えるとハートが減り、3つすべて失うとゲームオーバーです。"
+    },
+    {
+      "key": "tut_3_title",
+      "value": "メモモード"
+    },
+    {
+      "key": "tut_3_body",
+      "value": "迷ったときはメモをオンにして、候補の数字を小さく書いておきましょう。正しい数字を入れると、同じ行・列・ブロックのメモは自動で消えます。"
+    },
+    {
+      "key": "tut_4_title",
+      "value": "ヒント"
+    },
+    {
+      "key": "tut_4_body",
+      "value": "ヒントを押すと、まずどのマスをどう解けるか教えてくれます。もう一度押すと答えが入ります。無料ヒントを使い切ったら、広告を見て受け取れます。"
+    },
+    {
+      "key": "tut_5_title",
+      "value": "毎日チャレンジ"
+    },
+    {
+      "key": "tut_5_body",
+      "value": "毎日、全員共通の新しいパズルが登場します。連続で挑戦すると経験値ボーナスがもらえ、カレンダーにスタンプがたまります。"
+    },
+    {
+      "key": "common_close",
+      "value": "閉じる"
+    },
+    {
+      "key": "common_ok",
+      "value": "OK"
+    },
+    {
+      "key": "common_cancel",
+      "value": "キャンセル"
+    },
+    {
+      "key": "settings",
+      "value": "設定"
+    },
+    {
+      "key": "new_game",
+      "value": "新しいゲーム"
+    },
+    {
+      "key": "to_main",
+      "value": "メインへ"
+    },
+    {
+      "key": "resume_game",
+      "value": "続ける"
+    },
+    {
+      "key": "hint_reveal",
+      "value": "答えを見る"
+    },
+    {
+      "key": "sign_in",
+      "value": "ログイン"
+    },
+    {
+      "key": "tagline",
+      "value": "毎日1問、脳トレ"
+    },
+    {
+      "key": "daily_desc",
+      "value": "毎日新しいパズル、連続ボーナス"
+    },
+    {
+      "key": "done",
+      "value": "完了"
+    },
+    {
+      "key": "start_new_game",
+      "value": "新しいゲームを始める"
+    },
+    {
+      "key": "nav_achievements",
+      "value": "実績"
+    },
+    {
+      "key": "nav_leaderboard",
+      "value": "ランキング"
+    },
+    {
+      "key": "nav_theme",
+      "value": "テーマ"
+    },
+    {
+      "key": "nav_calendar",
+      "value": "カレンダー"
+    },
+    {
+      "key": "nav_stats",
+      "value": "統計"
+    },
+    {
+      "key": "unlimited",
+      "value": "無制限"
+    },
+    {
+      "key": "paused",
+      "value": "一時停止"
+    },
+    {
+      "key": "auto_complete",
+      "value": "自動完成"
+    },
+    {
+      "key": "tb_undo",
+      "value": "元に戻す"
+    },
+    {
+      "key": "tb_erase",
+      "value": "消しゴム"
+    },
+    {
+      "key": "tb_note",
+      "value": "メモ"
+    },
+    {
+      "key": "tb_hint",
+      "value": "ヒント"
+    },
+    {
+      "key": "tb_auto_notes",
+      "value": "自動メモ"
+    },
+    {
+      "key": "tb_answer",
+      "value": "答え"
+    },
+    {
+      "key": "revive_title",
+      "value": "ハートがなくなりました"
+    },
+    {
+      "key": "revive_body",
+      "value": "広告を見ると、ハート1つで続けられます。\n(1ゲームに1回)"
+    },
+    {
+      "key": "revive_ad",
+      "value": "広告を見て復活"
+    },
+    {
+      "key": "give_up",
+      "value": "あきらめる"
+    },
+    {
+      "key": "exp_double",
+      "value": "EXP 2倍を受け取る"
+    },
+    {
+      "key": "set_sfx",
+      "value": "効果音"
+    },
+    {
+      "key": "set_haptic",
+      "value": "振動"
+    },
+    {
+      "key": "set_hl_region",
+      "value": "同じ行・列・ブロックを強調"
+    },
+    {
+      "key": "set_hl_same",
+      "value": "同じ数字を強調"
+    },
+    {
+      "key": "set_auto_remove_notes",
+      "value": "正解入力時にメモを自動削除"
+    },
+    {
+      "key": "set_mistake_limit",
+      "value": "ミスは3回まで"
+    },
+    {
+      "key": "set_number_first",
+      "value": "数字先入力モード"
+    },
+    {
+      "key": "set_color_blind",
+      "value": "色覚サポートモード"
+    },
+    {
+      "key": "set_two_step_hint",
+      "value": "2段階ヒント(場所を案内→答え)"
+    },
+    {
+      "key": "set_privacy",
+      "value": "プライバシー・広告設定"
+    },
+    {
+      "key": "set_remove_ads",
+      "value": "広告を削除"
+    },
+    {
+      "key": "set_tutorial",
+      "value": "チュートリアルをもう一度"
+    },
+    {
+      "key": "set_language",
+      "value": "言語"
+    },
+    {
+      "key": "wd_0",
+      "value": "日"
+    },
+    {
+      "key": "wd_1",
+      "value": "月"
+    },
+    {
+      "key": "wd_2",
+      "value": "火"
+    },
+    {
+      "key": "wd_3",
+      "value": "水"
+    },
+    {
+      "key": "wd_4",
+      "value": "木"
+    },
+    {
+      "key": "wd_5",
+      "value": "金"
+    },
+    {
+      "key": "wd_6",
+      "value": "土"
+    },
+    {
+      "key": "tut_skip",
+      "value": "スキップ"
+    },
+    {
+      "key": "theme_locked_label",
+      "value": "ロック中"
+    },
+    {
+      "key": "theme_ad_trial",
+      "value": "広告で試す"
+    },
+    {
+      "key": "streak_short",
+      "value": "{0}日連続"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ namespace Sudoku.UI
             var date = DailyChallenge.TodayDate(DateTime.UtcNow);
             bool done = ctx.Flow.IsDailyCleared;
             info.text = Loc.T("daily_title", "오늘의 도전") + " · " + Loc.T("diff_" + DailyChallenge.DifficultyFor(date).ToString().ToLowerInvariant(), DailyChallenge.DifficultyFor(date).ToString());
-            streak.text = ctx.Progress.streakDays > 0 ? "🔥 " + ctx.Progress.streakDays : "";
+            streak.text = ctx.Progress.streakDays > 0 ? Loc.Fmt("streak_short", "연속 {0}일", ctx.Progress.streakDays) : "";
             doneMark.SetActive(done); pulse.SetActive(!done); _btn.interactable = !done;
         }
     }

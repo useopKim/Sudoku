@@ -24,14 +24,19 @@ namespace Sudoku.UI
         {
             if (_s != null) { _s.SecondTick -= OnSecond; _s.MistakeMade -= OnMistake; }
             _s = s; s.SecondTick += OnSecond; s.MistakeMade += OnMistake;
-            difficulty.text = Loc.T("diff_" + s.Difficulty.ToString().ToLowerInvariant(), s.Difficulty.ToString());
+            Loc.Changed -= ApplyDifficultyText; Loc.Changed += ApplyDifficultyText; ApplyDifficultyText();
             bool unlimited = s.MaxMistakes <= 0;
             if (infinite != null) infinite.SetActive(unlimited);
             foreach (var h in hearts) h.gameObject.SetActive(!unlimited);
             OnSecond((int)s.Elapsed); RefreshHearts();
         }
 
-        public void Unbind() { if (_s != null) { _s.SecondTick -= OnSecond; _s.MistakeMade -= OnMistake; _s = null; } }
+        void ApplyDifficultyText()
+        {
+            if (_s != null) difficulty.text = Loc.T("diff_" + _s.Difficulty.ToString().ToLowerInvariant(), _s.Difficulty.ToString());
+        }
+
+        public void Unbind() { Loc.Changed -= ApplyDifficultyText; if (_s != null) { _s.SecondTick -= OnSecond; _s.MistakeMade -= OnMistake; _s = null; } }
         void OnDestroy() => Unbind();
 
         void OnSecond(int sec) => timer.text = (sec / 60).ToString("00") + ":" + (sec % 60).ToString("00");

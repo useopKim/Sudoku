@@ -14,6 +14,7 @@
 Assets/_Project/
 ├── Editor
 │   ├── GameScreenBuilder.cs
+│   ├── LanguageSetup.cs
 │   ├── LobbyScreenBuilder.cs
 │   ├── PopupBuilder.cs
 │   ├── Sudoku.Editor.asmdef
@@ -26,7 +27,9 @@ Assets/_Project/
 ├── Resources
 │   └── Localization
 │       ├── en.json
-│       └── ko.json
+│       ├── ja.json
+│       ├── ko.json
+│       └── zh.json
 ├── Scripts
 │   ├── Core
 │   │   ├── Board
@@ -128,6 +131,7 @@ Assets/_Project/
         ├── CoreTests.cs
         ├── FeatureTests.cs
         ├── GameTests.cs
+        ├── LocalizationTests.cs
         ├── ScriptNamingTests.cs
         ├── StyleTests.cs
         └── Sudoku.Tests.EditMode.asmdef
